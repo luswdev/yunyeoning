@@ -1,5 +1,5 @@
 ---
-title: "關於本站"
+title: "本站介紹"
 subtitle: ["사이트소개"]
 description: ""
 icon: "article"
