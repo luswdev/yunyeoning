@@ -1,8 +1,9 @@
 ---
-title: "歌手 · 樂團"
+title:
 subtitle:
 description:
-icon: folder_shared
+icon:
+hideTitle: true
 weight: 1
 date: 2025-02-26
 images: []
