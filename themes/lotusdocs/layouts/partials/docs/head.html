@@ -1,7 +1,7 @@
 <head>
     <meta charset="utf-8" />
     <title>
-        {{- $url := replace .Permalink ( printf "%s" .Site.BaseURL) "" -}}
+        {{- $url := replace .Permalink ( printf "%s%s" .Site.BaseURL .Site.Params.docs.pathName) "" -}}
         {{- if eq $url "/" -}}
             {{- .Site.Title -}}
         {{- else -}}
