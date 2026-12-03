@@ -2,15 +2,16 @@
 layout: "song-view"
 title: "비행모드"
 subtitle: ["Flight Mode"]
-description: "Special Clip"
+description: "先行曲"
 icon: "genres"
-weight: 3
+weight: 1
 date: 2026-11-06
-images:
-composition:
-lyric:
-arrangement:
+images: ["/docs/latency/stupid/stupid.jpg"]
+composition: ["쥬피 (Juffie)", "Add Blessed (NEWTYPE)", "REIDD (NEWTYPE)", "Minhyeok (NEWTYPE)"]
+lyric: ["Chase (NEWTYPE)", "쥬피 (Juffie)"]
+arrangement: ["Add Blessed (NEWTYPE)", "REIDD (NEWTYPE)", "Minhyeok (NEWTYPE)"]
 youtube: "ggf1HbQ1OSs"
+aliases: ["/docs/latency/flight-mode/"]
 ---
 
 힘껏 뛰어도 벼룩 하나  
