@@ -5,7 +5,7 @@ subtitle: ["尹鍾信", "Yoon Jung Shin"]
 keywords: ["월간윤종신", "Monthly Project", "月刊尹鍾信"]
 description:
 icon: artist
-weight: 24
+weight: 71
 date: 1990-07-05
 entertainment: 미스틱스토리 (MYSTIC STORY)
 images: ["/docs/yoon-jung-shin/yoon-jung-shin.svg"]

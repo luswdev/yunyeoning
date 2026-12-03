@@ -5,7 +5,7 @@ subtitle: ["CHEEZE"]
 keywords: ["달총", "DALCHONG"]
 description:
 icon: artist
-weight: 22
+weight: 52
 date: 2011-12-16
 entertainment: MoodMingle
 images: ["/docs/cheeze/cheeze.svg"]

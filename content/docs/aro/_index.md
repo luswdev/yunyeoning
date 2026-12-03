@@ -4,7 +4,7 @@ title: "정아로"
 subtitle: ["ARO"]
 description:
 icon: artist
-weight: 23
+weight: 53
 date: 2018-07-11
 fandom: 아로마
 fandomTheme: "#B0DAB9, #FFAFBD"
