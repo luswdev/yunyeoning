@@ -175,6 +175,10 @@
             .readmore {
                 color: var(--white) !important;
             }
+            .material-icons:first-child {
+                font-variation-settings:
+                    'FILL' 1
+            }
         }
     }
 
