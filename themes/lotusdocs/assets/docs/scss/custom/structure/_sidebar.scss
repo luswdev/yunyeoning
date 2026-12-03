@@ -166,6 +166,11 @@
                     background-color: var(--sidebar-dropdown-hover-bg);
                     border-radius: 4px 0 0 4px;
                     margin: 4px 0 4px 0;
+
+                    .material-icons {
+                        font-variation-settings:
+                            'FILL' 1
+                    }
                 }
                 &:hover,
                 &.active {
@@ -332,6 +337,11 @@
         // .sidebar-menu li:hover > button,
         .sidebar-menu .sidebar-dropdown.current > button {
             color: var(--sidebar-primary) !important;
+
+            .material-icons {
+                font-variation-settings:
+                    'FILL' 1
+            }
         }
 
         .sidebar-brand {
