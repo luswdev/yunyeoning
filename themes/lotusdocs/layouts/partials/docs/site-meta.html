@@ -1,53 +1,60 @@
 
-<div class="site-meta col-12 col-md-6">
+<div class="site-meta col-12 col-md-6 col-xl-8 col-xxl-9">
     <h4>
         <i class="material-icons next-title-icon">leaderboard</i>
         <span class="next-title">本站總翻譯歌曲數</span>
     </h4>
-    <table class="table table-borderless">
-        <thead>
-            <tr>
-                <th scope="col" class="text-nowrap">歌手/樂團</th>
-                <th scope="col" class="text-nowrap">歌曲數</th>
-            </tr>
-        </thead>
-        <tbody>
-            {{ $totalLen := 0 }}
-            {{ $metaItem := slice }}
-            {{ range .Pages }}
-                {{ if eq .Params.layout "artist-view"}}
-                    {{ $songs := .Pages.Len }}
-                    {{ $songs = sub $songs (where .Pages ".Params.layout" "album-view").Len }}
-                    {{ range .Pages }}
-                        {{ if eq .Params.layout "album-view"}}
-                            {{ $songs = add $songs .Pages.Len }}
-                        {{ end }}
-                    {{ end }}
-                    {{ if $metaItem }}
-                        {{ $metaItem = $metaItem | append (dict "title" .Title "subtitle" .Params.subtitle "songs" $songs) }}
-                    {{ else }}
-                        {{ $metaItem = slice (dict "title" .Title "subtitle" .Params.subtitle "songs" $songs) }}
-                    {{ end }}
-                    {{ $totalLen = add $totalLen $songs }}
-                {{ end }}
-            {{ end }}
-            {{ range sort $metaItem "songs" "desc" }}
-                <tr>
-                    <td>
-                        {{ .title }}
-                        {{- if .subtitle }}
-                            ({{ delimit .subtitle " | " }})
-                        {{- end }}
-                    </td>
-                    <td class="font-monospace">
-                        {{ .songs }}
-                    </td>
-                </tr>
-            {{ end }}
-            <tr class="summary-row">
-                <td>總計</td>
-                <td class="font-monospace">{{ $totalLen }}</td>
-            </tr>
-        </tbody>
-    </table>
+    <div class="d-flex flex-column gap-2">
+        {{- $totalLen := 0 -}}
+        {{- $maxLen := 0 -}}
+        {{- $metaItem := slice -}}
+        {{- $total := len .Pages -}}
+        {{- $i := 0 -}}
+        {{- range .Pages -}}
+            {{- if eq .Params.layout "artist-view" -}}
+                {{- $songs := .Pages.Len -}}
+                {{- $songs = sub $songs (where .Pages ".Params.layout" "album-view").Len -}}
+                {{- range .Pages -}}
+                    {{- if eq .Params.layout "album-view" -}}
+                        {{- $songs = add $songs .Pages.Len -}}
+                    {{- end -}}
+                {{- end -}}
+                {{- if $metaItem -}}
+                    {{- $metaItem = $metaItem | append (dict "title" .Title "subtitle" .Params.subtitle "songs" $songs) -}}
+                {{- else -}}
+                    {{- $metaItem = slice (dict "title" .Title "subtitle" .Params.subtitle "songs" $songs) -}}
+                {{- end -}}
+                {{- if gt $songs $maxLen -}}
+                    {{- $maxLen = $songs -}}
+                {{- end -}}
+                {{- $totalLen = add $totalLen $songs -}}
+            {{- end -}}
+        {{- end -}}
+        {{- range sort $metaItem "songs" "desc" -}}
+            {{- $percent := div (mul .songs 100) $maxLen -}}
+            {{- $mix := 0 -}}
+            {{- if gt $total 1 -}}
+                {{- $mix = div (mul $i 100) (sub $total 1) -}}
+                {{- $i = add $i 1 -}}
+            {{ end -}}
+            <div class="position-relative rounded-1 overflow-hidden mb-1 site-meta-row">
+                <div class="position-absolute top-0 start-0 h-100"
+                    style="width: {{ $percent }}%; background: color-mix(in srgb, #fff {{ $mix }}%, var(--primary))">
+                </div>
+                <div class="position-relative d-flex justify-content-between align-items-center px-2 py-1 site-meta-item">
+                    <span>
+                        {{- .title -}}
+                        {{- if .subtitle -}}
+                        ({{- delimit .subtitle " | " -}})
+                        {{- end -}}
+                    </span>
+                    <strong>{{- .songs -}}</strong>
+                </div>
+            </div>
+        {{ end -}}
+        <div class="position-relative d-flex justify-content-between align-items-center px-2 py-1 summary-row">
+            <span>總計</span>
+            <strong>{{- $totalLen -}}</strong>
+        </div>
+    </div>
 </div>

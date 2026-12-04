@@ -222,15 +222,14 @@ h4 {
     }
 
     .site-meta {
-        tr, td {
-            color: var(--gray-500) !important;
+        .site-meta-item {
+             mix-blend-mode: difference;
         }
+
         .summary-row {
-            tr, td {
-                font-weight: bold;
-                color: var(--primary-300) !important;
-                font-size: 1.125rem;
-            }
+            font-weight: bold;
+            color: var(--primary-300) !important;
+            font-size: 1.125rem;
         }
     }
 }
