@@ -17,6 +17,25 @@ $code-block-padding-top: {{ if eq .Site.Params.docs.prism true -}}0{{ else }}1.2
 // Icon Fonts
 @import "custom/plugins/icons/google-material";
 
+// 1. Override the breakpoints
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1600px
+);
+
+// 2. Also update container max-widths so they stay consistent
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px,
+  xxl: 1540px
+);
+
 // Core files
 @import "../../scss/bootstrap/functions";
 @import "../../scss/bootstrap/variables";
