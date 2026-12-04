@@ -1,14 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0;url=/docs/">
-  <script>
-    window.location.href = "/docs/";
-  </script>
-  <title>Redirecting…</title>
-</head>
-<body>
-  <p>If you are not redirected automatically, follow <a href="/docs/">this link</a>.</p>
-</body>
+{{- $.Scratch.Set "pathName" (printf "%s" (.Site.Params.docs.pathName | default "docs")) -}}
+<html lang="zh-Hant">
+	<head>
+		<title>{{ .Site.Title }}</title>
+		{{- $docsPage := site.GetPage ($.Scratch.Get "pathName") -}}
+		<link rel="canonical" href="{{ $docsPage.Permalink }}">
+		<meta charset="utf-8">
+		<meta http-equiv="refresh" content="0; url={{ $docsPage.Permalink }}">
+	</head>
 </html>
