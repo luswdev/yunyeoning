@@ -1,4 +1,4 @@
-<div class="col-12 col-md-6">
+<div class="col-xxl-3 col-xl-4 col-md-6 col-12">
     <h4>
         <i class="material-icons next-title-icon">award_star</i>
         <span class="next-title">製作人們</span>
@@ -7,7 +7,7 @@
         {{- range slice "composition" "lyric" "arrangement" }}
             {{- $taxonomy := index site.Taxonomies . }}
             {{ with site.GetPage (printf "/%s" .) }}
-                <div id="list-item" class="col-md-8 col-12">
+                <div id="list-item" class="col-12">
                     <a class="text-decoration-none text-reset" href="{{ .Permalink }}">
                         <div class="card h-100 features feature-full-bg rounded p-4 position-relative overflow-hidden border-1\">
                             <span class="icon-color d-flex">
