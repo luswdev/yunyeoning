@@ -9,5 +9,4 @@ date: 2022-11-12
 entertainment: 신인류 (Shin In Ryu)
 publisher: 신인류 (Shin In Ryu), 포크라노스 (POCLANOS)
 images: ["/docs/shin-in-ryu/we-wish-docx/we-wish-docx.jpg"]
-draft: true
 ---
