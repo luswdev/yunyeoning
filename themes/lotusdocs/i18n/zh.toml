@@ -42,3 +42,12 @@
 
 [sponsor]
     other = "請我們一杯飲料!"
+
+[page_not_found_title]
+    other = "哎依古! 你從哪過來的啊親辜?"
+
+[page_not_found]
+    other = "我不知道你從哪進來的，但是..."
+
+[page_not_found_real]
+    other = "連結已失效或此頁面不存在"

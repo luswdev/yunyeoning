@@ -1,15 +1,19 @@
 <head>
     <meta charset="utf-8" />
     <title>
-        {{- $url := replace .Permalink ( printf "%s" .Site.BaseURL) "" }}
-        {{- $segments := split (strings.Trim .RelPermalink "/") "/" -}}
-        {{- if not (eq (len $segments) 1) -}}
-            {{ .Parent.Title }}:
-        {{ end }}
-        {{- if .Params.subtitle }}
-            {{- .Title }} ({{- delimit .Params.subtitle " | "}}) | {{ .Site.Params.docs.Title | default (.Site.Title) }}
-        {{- else }}
-            {{- .Title }} | {{ .Site.Params.docs.Title | default (.Site.Title) }}
+        {{- if eq .Kind "404" -}}
+            {{ site.Title }}
+        {{- else -}}
+            {{- $url := replace .Permalink ( printf "%s" .Site.BaseURL) "" }}
+            {{- $segments := split (strings.Trim .RelPermalink "/") "/" -}}
+            {{- if not (eq (len $segments) 1) -}}
+                {{ .Parent.Title }}:
+            {{ end }}
+            {{- if .Params.subtitle }}
+                {{- .Title }} ({{- delimit .Params.subtitle " | "}}) | {{ .Site.Params.docs.Title | default (.Site.Title) }}
+            {{- else }}
+                {{- .Title }} | {{ .Site.Params.docs.Title | default (.Site.Title) }}
+            {{- end -}}
         {{- end -}}
     </title>
     {{ if not hugo.IsProduction -}}

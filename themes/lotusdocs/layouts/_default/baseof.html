@@ -45,6 +45,7 @@
                                     </div>
                                     {{ end -}}
                                     <div class="docs-content col-12 {{ if .IsNode }}{{ else }}{{ if site.Params.docs.toc | default true }}{{ if and (ne .Params.toc false) (ne .TableOfContents "<nav id=\"TableOfContents\"></nav>") }}col-xl-9{{else}}{{end}}{{ else }}{{ end }}{{ end }} mt-0">
+                                        {{- if not (eq .Kind "404") -}}
                                         <div class="mb-0 d-flex">
                                             {{ if site.Params.docs.titleIcon | default false }}
                                             {{ if .Params.images | default false }}
@@ -67,6 +68,7 @@
                                                 {{- end -}}
                                             </h1>
                                         </div>
+                                        {{- end -}}
                                         {{- $subtitle := delimit ($currentPage.Params.subtitle | default slice) " | " -}}
                                         {{- $desc := $currentPage.Description -}}
                                         {{- $draft := .Draft -}}

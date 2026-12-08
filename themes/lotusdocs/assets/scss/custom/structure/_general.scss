@@ -32,4 +32,11 @@ p {
     @media (max-width: 767px) {
         min-height: calc(100vh - 241px);
     }
+
+    .btn {
+        &:hover {
+            text-decoration: none;
+            background-color: var(--primary);
+        }
+    }
 }

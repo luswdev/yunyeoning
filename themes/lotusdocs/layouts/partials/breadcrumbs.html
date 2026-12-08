@@ -8,6 +8,13 @@
             </a>
             <meta itemprop="position" content='{{ $data.Get "counter"}}' />
         </li>
+        {{- if eq .Kind "404" -}}
+            <li class="breadcrumb-item text-capitalize active" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                {{- $data.Add "counter" 1 }}
+                <span itemprop="name">404</span>
+                <meta itemprop="position" content='{{ $data.Get "counter"}}' />
+            </li>
+        {{- else -}}
         {{ $docRoot := .FirstSection.Title }}
         {{- range $index, $value := (after 1 .Ancestors.Reverse) }}
             {{ if eq $docRoot .Title }}
@@ -64,5 +71,6 @@
                 <meta itemprop="position" content='{{ $data.Get "counter"}}' />
             </li>
         {{ end }}
+    {{ end }}
     </ul>
 </nav>

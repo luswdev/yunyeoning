@@ -42,3 +42,30 @@ p {
 img {
     height: auto;
 }
+
+.four-oh-four {
+    // 100vh - header - footer - breadcrumbs - spacing
+    min-height: calc(100vh - 70px - 80px - 32px - 94px);
+
+    .funny {
+        font-size: 5.5rem;
+        color: var(--primary);
+    }
+
+    @media (max-width: 767px) {
+        min-height: calc(100vh - 241px);
+
+        .funny {
+            font-size: 4.25rem;
+        }
+    }
+
+    .btn {
+        &:hover {
+            text-decoration: none !important;
+            background-color: var(--primary) !important;
+            border-color: var(--primary) !important;
+            color: var(--white) !important;
+        }
+    }
+}
