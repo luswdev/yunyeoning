@@ -11,6 +11,7 @@ composition: ["이승윤"]
 lyric: ["이승윤"]
 arrangement: ["이승윤", "조희원", "지용희", "이정원"]
 youtube: "NS9akHHu8uA"
+createAt: 2026-11-18T19:39:08+09:00
 ---
 
 생각을 정돈하려다  

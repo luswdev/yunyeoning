@@ -11,6 +11,7 @@ lyric: ["유희열"]
 arrangement: ["윤석철"]
 youtube: "sOgsp64fw0M"
 description: "主打歌"
+createAt: 2025-07-17T10:49:25+08:00
 ---
 
 한참을 아무 말도 없었다  

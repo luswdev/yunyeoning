@@ -10,6 +10,7 @@ composition: ["이동혁", "GESTURE", "샤넌 배", "ONE.KI", "Elum", "이시연
 lyric: ["이동혁", "GESTURE", "이아희", "이시연", "홍지혜"]
 arrangement: ["이동혁", "Jin Rico"]
 youtube: "kdPfMUAzmSo"
+createAt: 2025-06-11T10:53:15+08:00
 ---
 
 {{< qwerinfo only="wr" >}}

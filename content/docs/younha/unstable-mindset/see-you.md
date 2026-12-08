@@ -10,6 +10,7 @@ composition: ["윤하"]
 lyric: ["윤하"]
 arrangement: ["DOKO", "이태욱"]
 youtube: "HNUnIwx7iqs"
+createAt: 2025-02-27T10:20:46+08:00
 ---
 
 안녕 오랜만이야  

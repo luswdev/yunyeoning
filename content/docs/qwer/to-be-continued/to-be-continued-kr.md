@@ -10,6 +10,7 @@ composition: ["이동혁", "이범훈", "GESTURE", "Elum"]
 lyric: ["이동혁", "샤넌 배", "김혜정", "솔희"]
 arrangement: ["이범훈", "이동혁"]
 youtube: "xaCqxwuYa8k"
+createAt: 2026-08-15T16:46:58+09:00
 ---
 
 투명해진 세상 위에서  

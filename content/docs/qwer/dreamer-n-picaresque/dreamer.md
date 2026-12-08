@@ -12,6 +12,7 @@ lyric: ["이동혁", "GESTURE", "김혜정", "김도하"]
 arrangement: ["이동혁", "홍훈기"]
 youtube: "91YrsgWQcEo"
 aliases: ["/docs/qwer/shounenmanga/"]
+createAt: 2026-09-15T18:18:12+09:00
 ---
 
 {{< qwerinfo >}}

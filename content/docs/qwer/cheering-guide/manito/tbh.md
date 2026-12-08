@@ -8,6 +8,7 @@ images: ["/docs/qwer/manito/manito.jpg"]
 youtube: "i2fkN1WX1n0"
 description: "官方應援法"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 **(One! Two! Q! W! E! R!)**  

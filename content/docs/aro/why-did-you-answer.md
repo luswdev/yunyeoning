@@ -11,6 +11,7 @@ composition: ["정아로", "310"]
 lyric: ["정아로"]
 arrangement: ["T.032"]
 youtube: "RvRmvPTJ_Do"
+createAt: 2026-08-05T14:46:16+09:00
 ---
 
 어설픈 게 부끄러웠어  

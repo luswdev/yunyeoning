@@ -11,6 +11,7 @@ composition: ["헨"]
 lyric: ["헨"]
 arrangement: ["헨"]
 youtube: "4PachJQanJc"
+createAt: 2025-06-09T13:17:41+08:00
 ---
 
 세상과 다른 눈으로 나를 사랑하는  

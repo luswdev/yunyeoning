@@ -11,6 +11,7 @@ lyric: ["권진아"]
 arrangement: ["박문치"]
 youtube: "v5lkiuAcJQU"
 description: "主打歌"
+createAt: 2025-07-31T12:32:12+08:00
 ---
 
 자꾸 생각이 나  

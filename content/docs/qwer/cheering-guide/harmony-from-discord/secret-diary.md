@@ -7,6 +7,7 @@ weight: 3
 images: ["/docs/qwer/harmony-from-discord/harmony-from-discord.jpg"]
 youtube: "WXa3lPClJiA?start=829"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 오늘 날씨도 딱 취향이구  

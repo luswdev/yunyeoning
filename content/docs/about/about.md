@@ -6,6 +6,7 @@ icon: "article"
 weight: 1
 date: 2025-02-26
 images: []
+createAt: 2026-07-21T18:17:55+09:00
 ---
 
 此網站的所有歌詞皆由本站作者 유년잉 (@yunyeoning) 所翻譯，若需轉載無需詢問，唯請註明出處: [YN/K-POP 歌詞翻譯站](https://kr.lusw.dev/docs/)

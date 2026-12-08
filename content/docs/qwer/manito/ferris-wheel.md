@@ -10,6 +10,7 @@ composition: ["이동혁", "Elum", "김승준", "GESTURE", "홍지혜"]
 lyric: ["이동혁", "김혜정"]
 arrangement: ["이동혁", "김승준"]
 youtube: "t1uz-n3BFmQ"
+createAt: 2025-10-08T12:58:11+08:00
 ---
 
 하루가 너무 빠른 기분이 드는 날  

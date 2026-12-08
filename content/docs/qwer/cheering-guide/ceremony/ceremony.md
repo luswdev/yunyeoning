@@ -8,6 +8,7 @@ images: ["/docs/qwer/ceremony/ceremony.jpg"]
 youtube: "vqfSealefyQ"
 description: "官方應援法"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T16:04:37+09:00
 ---
 
 **(One! Two! Q! W! E! R!)  

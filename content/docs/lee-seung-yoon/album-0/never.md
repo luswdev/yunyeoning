@@ -11,6 +11,7 @@ composition: ["이승윤"]
 lyric: ["이승윤"]
 arrangement: ["이승윤", "조희원", "지용희", "이정원"]
 youtube: "VtDyrG3jn9c"
+createAt: 2026-11-18T22:13:26+09:00
 ---
 
 문 닫고 이리 들어와  

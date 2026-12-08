@@ -10,6 +10,7 @@ composition: ["권진아"]
 lyric: ["권진아"]
 arrangement: ["권진아", "홍소진"]
 youtube: "BxJ1nrBEcPE"
+createAt: 2025-04-27T22:27:31+08:00
 ---
 
 툭툭 털고 일어나  

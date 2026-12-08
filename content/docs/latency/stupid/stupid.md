@@ -11,6 +11,7 @@ composition: ["hayawn", "Wavycake"]
 lyric: ["hayawn"]
 arrangement: ["hayawn", "EUGENE", "최영훈"]
 youtube: "LSpRrt9fbFk"
+createAt: 2026-12-04T15:31:24+08:00
 ---
 
 부족했던 나라서  

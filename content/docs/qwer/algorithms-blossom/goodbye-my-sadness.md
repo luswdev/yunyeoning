@@ -10,6 +10,7 @@ composition: ["이동혁", "한아영", "GESTURE", "Elum", "홍지혜"]
 lyric: ["이동혁", "김혜정", "GESTURE", "Elum", "이아희", "이시연"]
 arrangement: ["이동혁", "한아영"]
 youtube: "5riuR07c8Dc"
+createAt: 2026-08-09T17:27:48+09:00
 ---
 
 어떻게 지냈어  

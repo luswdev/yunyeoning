@@ -11,6 +11,7 @@ composition: ["Hebi", "EUGENE", "이재호"]
 lyric: ["Hebi"]
 arrangement: ["EUGENE", "이재호"]
 youtube: "40IQpOAihfo"
+createAt: 2026-12-04T13:28:40+08:00
 ---
 
 사랑이라는 걸  

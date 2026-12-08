@@ -8,6 +8,7 @@ images: ["/docs/qwer/in-a-million-noises-ill-be-your-harmony/in-a-million-noises
 description: "官方應援法"
 youtube: "4gTASQPEm48"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 **(孔 架 孔 架 孔架架 孔架 x3)**  

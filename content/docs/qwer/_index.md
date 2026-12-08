@@ -37,6 +37,8 @@ milestones:
       remark: "金雞蛋與 Chodan 透過 YouTube 影片 <최애의 아이들 我推的孩子們> 正式宣佈 QWER 成軍"
     - when: 2023-10-18
       remark: "以單曲 <Harmony from Discord> 正式出道"
+    - when: 2024-08-02
+      remark: "首次參與指標性音樂祭 <Pantaport>"
     - when: 2024-08-22
       remark: "獲頒 <2024 KWDA 本賞> 以及 <2024 KWDA 最佳樂團賞>"
     - when: 2024-09-03
@@ -65,18 +67,29 @@ milestones:
       remark: "宣布進行第一次世界巡演 <ROCKATION>"
     - when: 2025-08-21
       remark: "獲頒 <2024 KWDA 本賞> 以及 <2024 KWDA Best All-Around Musician 賞>"
+    - when: 2025-09-26
+      remark: "首次參與指標性音樂祭 <釜山國際搖滾音樂祭>"
     - when: 2025-10-25
       remark: "獲頒 <TikTok Awards Korea 2025 最佳人氣賞>"
     - when: 2025-12-06
-      remark: "獲頒 <AAA 最佳樂團賞>"
+      remark: "獲頒 <2025 AAA 最佳樂團賞>"
     - when: 2026-01-16
       remark: "預告將為動畫 <盗掘王> 演唱 OP <SHOW DOWN>"
     - when: 2026-02-11
-      remark: "獲頒 <第二屆 D Awards 最佳樂團> 以及 <第一屆 D Awards DELIGHT BLUE LABEL> "
+      remark: "獲頒 <第二屆 D Awards 最佳樂團> 以及 <第二屆 D Awards DELIGHT BLUE LABEL> "
     - when: 2026-07-08
       remark: "以動畫 <盗掘王> OP <SHOW DOWN> 正式於日本出道"
+    - when: 2025-07-12
+      remark: "宣布進行第二次世界巡演 <ROCKATION ROCKET LAUNCH!!>"
     - when: 2026-07-31
-      remark: "首次登上音樂季 <Pantaport> 主舞台"
+      remark: "首次登上音樂祭 <Pantaport> 主舞台"
+    - when: 2026-08-27
+      remark: "獲頒 <2026 KWDA 最佳樂團賞>"
+    - when: 2026-08-28
+      remark: "獲頒 <2026 NEWSIS K-EXPO STO 代表理事賞>"
+    - when: 2026-12-06
+      remark: "獲頒 <2026 AAA 最佳音樂人賞>"
+createAt: 2025-04-07T11:50:18+08:00
 ---
 
 {{< membertable theme="#2fa1c2" >}}

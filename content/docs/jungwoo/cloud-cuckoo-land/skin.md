@@ -10,6 +10,7 @@ composition: ["정우"]
 lyric: ["정우"]
 arrangement: ["구름"]
 youtube: "NgNSGF0KcpY"
+createAt: 2026-07-21T16:11:18+09:00
 ---
 
 아주 아주 많이 낡았으니까  

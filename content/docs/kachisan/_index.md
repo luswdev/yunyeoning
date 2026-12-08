@@ -9,6 +9,7 @@ weight: 7
 date: 2023-02-22
 images: ["/docs/kachisan/kachisan.png"]
 links: ["yt|@kachisan", "ig|kachisanrecords", "xcom|kachisanband", "lt|kachisan"]
+createAt: 2026-11-16T16:02:48+09:00
 ---
 
 {{< membertable theme="#00542f" titlePic="/docs/kachisan/kachisan.png" >}}

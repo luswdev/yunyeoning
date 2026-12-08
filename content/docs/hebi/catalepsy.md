@@ -11,6 +11,7 @@ composition: ["秋浦智裕"]
 lyric: ["柴山太朗"]
 arrangement: ["秋浦智裕"]
 youtube: "rO1_2oN-0lA"
+createAt: 2026-08-08T20:13:33+09:00
 ---
 
 <!-- 사랑의 형태가 이렇게나 아름답다는 걸 몰랐어   -->

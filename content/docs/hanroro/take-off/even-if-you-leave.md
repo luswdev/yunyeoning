@@ -11,6 +11,7 @@ lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "JyoltvsJ9Fw"
 description: "先行單曲"
+createAt: 2026-08-03T19:16:22+09:00
 ---
 
 주워야 하는 것  

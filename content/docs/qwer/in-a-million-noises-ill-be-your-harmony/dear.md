@@ -11,6 +11,7 @@ lyric: ["이동혁", "김혜정", "이시연", "이아희", "장나영", "홍지
 arrangement: ["이동혁", "홍훈기"]
 youtube: "pifz9JH1Re8"
 description: "主打歌"
+createAt: 2025-06-09T18:00:40+08:00
 ---
 
 {{< qwerinfo >}}

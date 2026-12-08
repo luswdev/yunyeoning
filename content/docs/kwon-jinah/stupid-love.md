@@ -11,6 +11,7 @@ composition: ["권진아"]
 lyric: ["권진아"]
 arrangement: ["홍소진", "권영찬"]
 youtube: "APYhSUUdayQ"
+createAt: 2025-08-01T16:19:16+08:00
 ---
 
 괜한 생각을 했었나 봐  

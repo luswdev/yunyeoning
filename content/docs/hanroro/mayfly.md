@@ -11,6 +11,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "ss_WdwNGawM"
+createAt: 2026-08-03T14:22:13+09:00
 ---
 
 우린 마치 겨울 향기  

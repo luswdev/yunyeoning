@@ -7,6 +7,7 @@ weight: 4
 images: ["/docs/qwer/manito/manito.jpg"]
 youtube: "xDTyCpZcStE?start=618"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 두 손에 쥔 이 기타와  

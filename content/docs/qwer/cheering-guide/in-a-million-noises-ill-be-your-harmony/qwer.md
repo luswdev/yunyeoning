@@ -7,6 +7,7 @@ weight: 3
 images: ["/docs/qwer/in-a-million-noises-ill-be-your-harmony/in-a-million-noises-ill-be-your-harmony.jpg"]
 youtube: "805bqGTNMXo"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 간만에 톡하고 검색해 본 My Name  

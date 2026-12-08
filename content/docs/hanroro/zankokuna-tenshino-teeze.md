@@ -11,6 +11,7 @@ composition: ["佐藤英敏"]
 lyric: ["임성현", "Nubi"]
 arrangement: ["임성현", "김무정", "김태형"]
 youtube: "MFo78DzVtr8"
+createAt: 2026-07-30T18:54:28+09:00
 ---
 
 잔혹한 천사의 그 모습처럼  

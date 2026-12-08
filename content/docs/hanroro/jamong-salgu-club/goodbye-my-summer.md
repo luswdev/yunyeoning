@@ -11,6 +11,7 @@ lyric: ["한로로"]
 arrangement: ["Ryo", "HAH"]
 youtube: "tKERw3_ked0"
 description: "主打歌"
+createAt: 2025-08-04T22:15:14+08:00
 ---
 
 만약 우리가 서로에게서  

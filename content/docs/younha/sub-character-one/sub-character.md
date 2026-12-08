@@ -11,6 +11,7 @@ composition: ["wizu"]
 lyric: ["wizu"]
 arrangement: ["All day one"]
 youtube: "4TRS7y4qdWs"
+createAt: 2026-07-12T16:45:15+09:00
 ---
 
 언제나처럼  

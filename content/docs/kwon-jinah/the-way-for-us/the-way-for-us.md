@@ -10,6 +10,7 @@ composition: ["권진아"]
 lyric: ["권진아"]
 arrangement: ["임헌일"]
 youtube: "o21cd8nXvsQ"
+createAt: 2026-06-30T14:51:26+09:00
 ---
 
 서둘러 시간이 흘러  

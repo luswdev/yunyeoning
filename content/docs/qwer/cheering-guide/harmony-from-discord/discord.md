@@ -8,6 +8,7 @@ images: ["/docs/qwer/harmony-from-discord/harmony-from-discord.jpg"]
 youtube: "WXa3lPClJiA?start=590"
 description: "官方應援法"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 **(歡呼)  

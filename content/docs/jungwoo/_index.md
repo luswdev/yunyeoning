@@ -9,6 +9,7 @@ weight: 14
 date: 2019-09-05
 images:
 links: ["yt|@6th_saturday", "ig|6th_saturday", "xcom|6th_Saturday", "nb|notnct", ]
+createAt: 2026-07-21T16:11:02+09:00
 ---
 
 {{< membertable title=false theme="#505e6c" >}}

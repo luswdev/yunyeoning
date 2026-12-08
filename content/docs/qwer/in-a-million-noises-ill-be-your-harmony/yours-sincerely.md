@@ -10,6 +10,7 @@ composition: ["이아희", "이시연", "홍지혜", "장나영", "이동혁", "
 lyric: ["장나영", "이시연", "이아희", "홍지혜", "이동혁"]
 arrangement: ["이동혁"]
 youtube: "-Fz2vfp4BdY"
+createAt: 2025-06-11T10:04:42+08:00
 ---
 
 {{< qwerinfo >}}

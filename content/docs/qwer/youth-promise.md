@@ -11,6 +11,7 @@ composition: ["홍지혜", "이아희", "장나영", "이시연"]
 lyric: ["홍지혜", "이아희", "장나영", "이시연"]
 arrangement:
 youtube: "CGvqj7bzCVY"
+createAt: 2025-05-25T01:07:52+08:00
 ---
 
 {{< qwerinfo >}}

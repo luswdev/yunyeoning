@@ -12,6 +12,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["진동욱"]
 youtube: "tFEe3pwlQgE"
+createAt: 2026-08-07T16:54:43+09:00
 ---
 
 당신의 밤은 나의 밤과 같습니까  

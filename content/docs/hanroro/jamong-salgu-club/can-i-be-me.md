@@ -12,6 +12,7 @@ arrangement: ["Ryo"]
 youtube: "nhntH2wn3m0"
 description: "先行曲"
 aliases: ["/docs/hanroro/can-i-be-me/"]
+createAt: 2025-07-11T11:17:11+08:00
 ---
 
 기우는 새벽에 매달린 채 밝아온 천국  

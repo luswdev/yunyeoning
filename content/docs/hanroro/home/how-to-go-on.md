@@ -11,6 +11,7 @@ composition: ["한로로", "진동욱"]
 lyric: ["한로로"]
 arrangement: ["진동욱", "이새", "배도협", "유병현", "Steven"]
 youtube: "puw1hdSnSX0"
+createAt: 2026-08-06T15:36:45+09:00
 ---
 
 얼굴은 젖었지만  

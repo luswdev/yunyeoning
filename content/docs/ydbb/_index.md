@@ -10,6 +10,7 @@ date: 2021-03-09
 entertainment: 엠피엠지뮤직 (MPMG Music)
 images: ["/docs/ydbb/ydbb-circle.svg"]
 links: ["home|https://mpmgmusic.com/yudabinband", "yt|@ydbband", "xcom|yudabinband", "ig|ydbband", "tk|@yudabinband", "sc|band_ydb", "bs|ydbb"]
+createAt: 2026-06-29T17:54:56+09:00
 ---
 
 {{< membertable theme="#f88131" titlePic="/docs/ydbb/ydbb.svg" >}}

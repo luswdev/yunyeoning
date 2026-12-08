@@ -10,6 +10,7 @@ composition: ["이등대"]
 lyric: ["이등대"]
 arrangement: ["리도어"]
 youtube: "aU9p-IeKAJw"
+createAt: 2026-11-11T20:19:43+09:00
 ---
 
 어색했던 우리는  

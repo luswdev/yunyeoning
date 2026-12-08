@@ -11,6 +11,7 @@ lyric: ["권진아"]
 arrangement: ["권진아", "홍소진"]
 youtube: "krszz0q45oA"
 description: "先行曲"
+createAt: 2026-07-22T15:48:21+09:00
 ---
 
 이 사랑은 너의 발밑에  

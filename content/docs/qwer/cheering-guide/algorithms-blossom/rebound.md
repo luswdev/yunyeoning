@@ -7,6 +7,7 @@ weight: 7
 images: ["/docs/qwer/algorithms-blossom/algorithms-blossom.jpg"]
 youtube: "ZK9BBZZnVCc"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 **(喔伊!)**  

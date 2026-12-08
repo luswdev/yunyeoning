@@ -11,6 +11,7 @@ composition: ["이동혁", "징고 (ZINGO)", "김민혁", "샤넌 배", "GESTURE
 lyric: ["이동혁", "김혜정", "샤넌 배", "Mozee", "전예림"]
 arrangement: ["징고 (ZINGO)", "김승준"]
 youtube: "8IMPpF2tIWI"
+createAt: 2025-06-07T15:53:15+08:00
 ---
 
 {{< qwerinfo >}}

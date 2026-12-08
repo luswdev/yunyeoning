@@ -10,6 +10,7 @@ composition: ["밍지션 (minGition)", "Sophia Pae"]
 lyric: ["권진아"]
 arrangement: ["밍지션 (minGition)"]
 youtube: "4l8DlIQ8O7g"
+createAt: 2025-07-30T16:49:59+08:00
 ---
 
 아직 잠들기에는 너무나도 일러  

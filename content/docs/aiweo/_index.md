@@ -10,6 +10,7 @@ date: 2026-10-01
 entertainment: authentic
 images: ["/docs/aiweo/aiweo-white.svg"]
 links: ["yt|@aiweo_official", "ig|a.i.w.e.o", "nb|authenticgirlband", "mnp|aiweo"]
+createAt: 2026-10-22T14:07:54+09:00
 ---
 
 {{< membertable theme="#faf7f9" titlePic="/docs/aiweo/aiweo.svg" >}}

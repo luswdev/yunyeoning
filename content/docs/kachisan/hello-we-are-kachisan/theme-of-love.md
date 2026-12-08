@@ -11,6 +11,7 @@ composition: ["한태인", "김진호"]
 lyric: ["한태인"]
 arrangement: ["한태인", "김진호", "최선용"]
 youtube: "RJvjoFYydCo"
+createAt: 2026-11-23T14:46:14+08:00
 ---
 
 다른 말로 풀 수 없는  

@@ -11,6 +11,7 @@ lyric: ["이동혁", "이범훈", "GESTURE"]
 arrangement: ["이동혁", "이범훈"]
 youtube: "RbsIAy0t9fY"
 draft: true
+createAt: 2026-11-23T11:18:37+08:00
 ---
 
 {{< qwerinfo >}}

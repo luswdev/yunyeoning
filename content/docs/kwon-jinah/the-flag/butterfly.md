@@ -10,6 +10,7 @@ composition: ["권진아"]
 lyric: ["권진아"]
 arrangement: ["홍소진"]
 youtube: "ipJl896q7IM"
+createAt: 2025-07-31T16:44:09+08:00
 ---
 
 가두려 하면 할수록  

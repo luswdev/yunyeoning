@@ -11,6 +11,7 @@ lyric: ["조원상", "이도훈"]
 arrangement: ["조원상", "EUGENE", "이도훈", "O.YEON", "최영훈", "정수완"]
 youtube: "UOlTw3gZuCo"
 description: "主打歌"
+createAt: 2026-02-17T17:37:26+09:00
 ---
 
 사라져 가네  

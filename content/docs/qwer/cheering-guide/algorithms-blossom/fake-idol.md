@@ -7,6 +7,7 @@ weight: 2
 images: ["/docs/qwer/algorithms-blossom/fake-idol.jpg"]
 youtube: "V2Hb9Vg9IyQ"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 만나서 반가워 우릴 소개하자면  

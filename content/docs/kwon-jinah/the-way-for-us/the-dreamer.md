@@ -10,6 +10,7 @@ composition: ["권진아"]
 lyric: ["권진아"]
 arrangement: ["권진아"]
 youtube: "ittiKeNjxPs"
+createAt: 2025-07-28T12:46:37+08:00
 ---
 
 난 여행가가 될 거야  

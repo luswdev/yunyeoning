@@ -11,6 +11,7 @@ composition: ["조원상", "EUGENE", "이도훈", "O.YEON", "최영훈"]
 lyric: ["조원상", "이도훈"]
 arrangement: ["조원상", "EUGENE", "이도훈", "O.YEON", "최영훈"]
 youtube: "yomKWG44odg"
+createAt: 2026-08-05T17:45:43+09:00
 ---
 
 아니라는 그 소리가  

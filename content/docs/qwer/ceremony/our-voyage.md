@@ -10,6 +10,7 @@ composition: ["이동혁", "김승준", "GESTURE"]
 lyric: ["이동혁", "김혜정"]
 arrangement: ["이동혁", "김승준"]
 youtube: "FifVV3t38Vk"
+createAt: 2026-07-27T17:06:46+09:00
 ---
 
 {{< qwerinfo >}}

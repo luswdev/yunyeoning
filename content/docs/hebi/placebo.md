@@ -11,6 +11,7 @@ composition: ["희장(Coke paris)", "김기산", "김명관"]
 lyric: ["FLAME"]
 arrangement: ["희장(Coke paris)"]
 youtube: "xOWY1_JYeGI"
+createAt: 2026-08-09T14:11:59+09:00
 ---
 
 <!-- 쥐어짜 내진 마음이 너무 고통스러워  -->

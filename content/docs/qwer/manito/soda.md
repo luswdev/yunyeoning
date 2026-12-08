@@ -11,6 +11,7 @@ lyric: ["이동혁", "ALG", "Camgirl", "GESTURE", "권애진 (MonoTree)", "Elum"
 arrangement: ["빅싼초 (Yummy Tone)", "Sonsiaaa"]
 youtube: "SKztjYndS_s"
 draft: true
+createAt: 2026-11-23T11:18:37+08:00
 ---
 
 {{< qwerinfo only="er" >}}

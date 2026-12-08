@@ -10,6 +10,7 @@ composition: ["한로로", "진동욱"]
 lyric: ["한로로"]
 arrangement: ["진동욱", "이새", "배도협", "유병현", "Steven"]
 youtube: "VQPnYg1a3hk"
+createAt: 2026-07-27T21:43:48+09:00
 ---
 
 돌아온 나의 집엔  

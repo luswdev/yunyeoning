@@ -11,6 +11,7 @@ organize: 2020-01-06
 entertainment: AT AREA
 images: ["/docs/redoor/redoor.svg"]
 links: ["ig|band_redoor", "yt|@bandredoor1330"]
+createAt: 2026-10-29T15:06:31+09:00
 ---
 
 {{< membertable theme="#000,#fff,#4A7691" primaryTheme="#4A7691" titlePic="/docs/redoor/redoor-b.svg" >}}

@@ -11,6 +11,7 @@ composition: ["예빛"]
 lyric: ["예빛"]
 arrangement: ["구름"]
 youtube: "U-G3tZXWgiY"
+createAt: 2026-06-29T18:12:46+09:00
 ---
 
 덜컹이는 소리  

@@ -9,4 +9,5 @@ date: 2025-08-04
 entertainment: authentic
 publisher: 더 볼트 (THE VAULT)
 images: ["/docs/hanroro/jamong-salgu-club/jamong-salgu-club.jpg"]
+createAt: 2025-08-04T22:15:14+08:00
 ---

@@ -10,6 +10,7 @@ composition: ["유다빈", "이준형"]
 lyric: ["이준형", "유다빈", "김정훈"]
 arrangement: ["유다빈밴드"]
 youtube: "c-QKXFDbrUY"
+createAt: 2026-07-07T15:14:48+09:00
 ---
 
 사뿐사뿐 지나갈 순 없을 거야  

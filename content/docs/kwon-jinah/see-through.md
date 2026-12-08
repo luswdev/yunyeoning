@@ -12,6 +12,7 @@ lyric: ["프라이머리", "Zion.T"]
 arrangement: ["MELODESIGN"]
 original: ["프라이머리"]
 youtube: "OHCJEpPsmA0"
+createAt: 2025-07-15T14:49:54+08:00
 ---
 
 Party time  

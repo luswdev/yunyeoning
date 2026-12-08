@@ -9,4 +9,5 @@ date: 2023-03-20
 entertainment: 까치산 (KACHISAN)
 publisher: 까치산 (KACHISAN)
 images: ["/docs/kachisan/hello-we-are-kachisan/hello-we-are-kachisan.jpg"]
+createAt: 2026-11-23T14:46:14+08:00
 ---

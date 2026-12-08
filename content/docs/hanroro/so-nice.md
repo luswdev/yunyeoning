@@ -11,6 +11,7 @@ composition: ["이원석 (of 데이브레이크)"]
 lyric: ["김장원", "김선일"]
 arrangement: ["진동욱"]
 youtube: "sVCslmpfZrc"
+createAt: 2026-08-07T17:17:59+09:00
 ---
 
 기분이 좋아  

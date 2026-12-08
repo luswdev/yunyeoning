@@ -11,6 +11,7 @@ composition: ["명지수"]
 lyric: ["명지수"]
 arrangement: ["명지수", "공동민", "장지훈", "연광모"]
 youtube: "p3sFASELuac"
+createAt: 2026-08-05T16:50:00+09:00
 ---
 
 그대 마음 강물 따라서  

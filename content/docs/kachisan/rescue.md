@@ -11,6 +11,7 @@ composition: ["한태인", "김진호"]
 lyric: ["한태인"]
 arrangement: ["한태인", "김진호", "최선용"]
 youtube: "LK2F2ZyCCgk"
+createAt: 2026-11-18T18:51:23+09:00
 ---
 
 불러볼까 하면서도  

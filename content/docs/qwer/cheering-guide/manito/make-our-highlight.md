@@ -7,6 +7,7 @@ weight: 6
 images: ["/docs/qwer/manito/manito.jpg"]
 youtube: "4uodvtnc1rc"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 늘 상상했었던 내 최고의 순간은  

@@ -10,6 +10,7 @@ composition: ["Hey Farmer", "샤넌 배", "GESTURE"]
 lyric: ["샤넌 배", "Hey Farmer"]
 arrangement: ["Hey Farmer"]
 youtube: "87Impwz_sQ4"
+createAt: 2026-08-08T16:02:51+09:00
 ---
 
 익숙한 공기  

@@ -11,6 +11,7 @@ lyric: ["권진아"]
 arrangement: ["황현조"]
 youtube: "PMc14eq2AwA"
 draft: "true"
+createAt: 2026-11-23T11:18:37+08:00
 ---
 
 It’s all about the 87 days  

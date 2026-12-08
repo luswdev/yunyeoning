@@ -10,6 +10,7 @@ composition: ["구름", "달총"]
 lyric: ["구름", "달총"]
 arrangement: ["구름"]
 youtube: "0FgA_tn9f6c"
+createAt: 2025-07-26T22:24:43+08:00
 ---
 
 오늘같이 싱그러운 날  

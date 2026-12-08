@@ -10,6 +10,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "h0KIWaUEIgQ"
+createAt: 2025-06-21T15:21:15+08:00
 ---
 
 영원을 꿈꾸던 널 떠나보내고  

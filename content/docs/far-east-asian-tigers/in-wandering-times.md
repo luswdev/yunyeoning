@@ -11,6 +11,7 @@ composition: ["명지수"]
 lyric: ["명지수"]
 arrangement: ["명지수", "공동민", "연광모", "강용혁", "김하나"]
 youtube: "QR-mqWbGFW8"
+createAt: 2026-07-09T16:25:23+09:00
 ---
 
 아련한 추억들을 얘기하는  

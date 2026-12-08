@@ -10,6 +10,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "OmHl_zuoD1k"
+createAt: 2026-07-23T16:21:33+09:00
 ---
 
 나도 참 단순해요  

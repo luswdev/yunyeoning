@@ -12,6 +12,7 @@ composition: ["이적"]
 lyric: ["이적"]
 arrangement: ["이적"]
 youtube: "HASYkDA5ttU"
+createAt: 2025-07-29T16:58:07+08:00
 ---
 
 집에 오는 길은 때론 너무 길어  

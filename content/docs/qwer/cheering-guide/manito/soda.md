@@ -7,6 +7,7 @@ weight: 2
 images: ["/docs/qwer/manito/manito.jpg"]
 youtube: "3kLPtUUy4Lo"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 너무 짜릿해 Pop! 하고 터져버릴  

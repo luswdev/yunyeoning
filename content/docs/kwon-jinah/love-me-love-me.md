@@ -11,6 +11,7 @@ composition: ["권진아", "밍지션 (minGtion)"]
 lyric: ["권진아"]
 arrangement: ["밍지션 (minGtion)"]
 youtube: "0GB5z74x-bg"
+createAt: 2025-07-31T15:32:13+08:00
 ---
 
 너는 날 알면서  

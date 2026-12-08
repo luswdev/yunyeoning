@@ -7,6 +7,7 @@ weight: 1
 images: ["/docs/qwer/harmony-from-discord/harmony-from-discord.jpg"]
 youtube: "W_uXQ9i79E0?start=1809"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 조용하게 비춘 별 하나  

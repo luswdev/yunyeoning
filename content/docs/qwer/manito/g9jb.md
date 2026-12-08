@@ -10,6 +10,7 @@ composition: ["이동혁", "김승준", "GESTURE", "Elum", "홍지혜"]
 lyric: ["이동혁", "GESTURE", "Elum", "이아희", "홍지혜", "이시연", "장나영"]
 arrangement: ["이동혁", "김승준"]
 youtube: "a0OkChjJWl8"
+createAt: 2026-08-16T16:19:23+09:00
 ---
 
 {{< qwerinfo >}}

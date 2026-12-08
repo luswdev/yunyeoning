@@ -12,6 +12,7 @@ arrangement: ["진동욱", "이새", "배도협", "유병현"]
 youtube: "4HZ8wh2MMpQ"
 description: "先行曲"
 aliases: ["/docs/hanroro/system-error/"]
+createAt: 2025-08-06T17:48:27+08:00
 ---
 
 바삐 떠돌아다니는 언어는  

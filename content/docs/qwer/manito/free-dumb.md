@@ -10,6 +10,7 @@ composition: ["이동혁", "홍훈기", "김승준", "Elum"]
 lyric: ["이동혁", "Elum"]
 arrangement: ["이동혁", "김승준"]
 youtube: "Tor2ElSVEAk"
+createAt: 2026-08-09T18:26:06+09:00
 ---
 
 {{< qwerinfo >}}

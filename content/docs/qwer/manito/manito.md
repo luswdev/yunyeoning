@@ -11,6 +11,7 @@ lyric: ["이동혁", "김혜정", "홍지혜", "Elum"]
 arrangement: ["이범훈"]
 youtube: "bjq3GHO_Cc0"
 draft: true
+createAt: 2026-11-23T11:18:37+08:00
 ---
 
 {{< qwerinfo only="q" >}}

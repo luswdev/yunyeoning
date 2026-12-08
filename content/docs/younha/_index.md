@@ -16,6 +16,7 @@ images: ["/docs/younha/y-holics.png"]
 links: ["ig|younha_holic", "xcom|younhaholic","yt|@younha.official", "",
 "ig|younha_official||disabled", "xcom|YOUNHAOfficial||disabled",  "fb|officialyounha||disabled", "yt|@YOUNHAOFFICIAL|歸屬 C9 ent.|disabled", "dac|Y-Holics||disabled", "",
 "xcom|younha_jp|日本活動用|disabled", "yt|@younhajapan|日本活動用|disabled"]
+createAt: 2025-04-07T10:37:28+08:00
 ---
 
 {{< membertable title=false theme="#b8f9fb" titlePic="/docs/younha/younha.webp" >}}

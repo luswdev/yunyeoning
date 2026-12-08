@@ -10,6 +10,7 @@ composition: ["이동혁", "홍훈기", "Anchor", "GESTURE", "Elum"]
 lyric: ["이동혁", "김혜정"]
 arrangement: ["이동혁"]
 youtube: "H7K9NuM2TTc"
+createAt: 2025-10-08T10:50:00+08:00
 ---
 
 늘 상상했었던 내 최고의 순간은  

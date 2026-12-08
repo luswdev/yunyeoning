@@ -27,6 +27,8 @@
 
     {{ if and .GitInfo .Site.Params.docs.repoURL -}}
         {{ partial (printf "%s/%s" ($.Scratch.Get "pathName") "gitinfo") . }}
+    {{ else if and .Params.lastMod .Site.Params.docs.lastMod }}
+        {{ partial (printf "%s/%s" ($.Scratch.Get "pathName") "page-info") . }}
     {{ end -}}
 
     {{ if .Page.Store.Get "hasMermaid" }}

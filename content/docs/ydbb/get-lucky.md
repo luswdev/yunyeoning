@@ -11,6 +11,7 @@ composition: ["이준형", "유다빈", "유명종"]
 lyric: ["유다빈"]
 arrangement: ["유다빈밴드"]
 youtube: "5d5C3rKUb2E"
+createAt: 2026-06-29T18:01:54+09:00
 ---
 
 생각지도 못한 세찬 날을 보내고 난 너무  

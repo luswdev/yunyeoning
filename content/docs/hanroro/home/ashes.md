@@ -11,6 +11,7 @@ lyric: ["한로로"]
 arrangement: ["진동욱", "이새", "배도협", "유병현"]
 youtube: "C77DJ8nySoo"
 description: "主打歌"
+createAt: 2026-07-27T22:19:09+09:00
 ---
 
 날아가지 못하고  

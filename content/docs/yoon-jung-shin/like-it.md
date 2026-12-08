@@ -11,6 +11,7 @@ composition: ["포스티노"]
 lyric: ["윤종신"]
 arrangement: ["포스티노"]
 youtube: "97iF07jxJRg"
+createAt: 2026-07-27T00:33:10+09:00
 ---
 
 이제 괜찮니  

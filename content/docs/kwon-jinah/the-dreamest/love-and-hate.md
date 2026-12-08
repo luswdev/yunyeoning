@@ -12,6 +12,7 @@ arrangement: ["권덕근(WSHL:ST)", "clovd"]
 youtube: "z5SZ38rhXIc"
 description: "先行曲"
 draft: true
+createAt: 2025-06-02T21:08:23+08:00
 ---
 
 네가 아팠으면 좋겠어 나보다 훨씬 더  

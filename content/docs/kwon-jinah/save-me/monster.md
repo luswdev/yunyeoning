@@ -11,6 +11,7 @@ lyric: ["권진아"]
 arrangement: ["황현조"]
 youtube: "2Wk4vsz65jo"
 description: "主打歌"
+createAt: 2026-07-16T15:18:13+09:00
 ---
 
 매일 아침 그랬지  

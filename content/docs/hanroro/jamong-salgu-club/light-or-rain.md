@@ -10,6 +10,7 @@ composition: ["한로로", "Ryo"]
 lyric: ["한로로"]
 arrangement: ["Ryo"]
 youtube: "9hjnGy4aVgo"
+createAt: 2026-08-06T18:34:50+09:00
 ---
 
 자라나는 저 잡초에 남은 온기  

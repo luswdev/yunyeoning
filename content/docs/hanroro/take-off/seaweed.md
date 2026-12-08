@@ -10,6 +10,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "tFaVjhyGuqM"
+createAt: 2026-07-14T15:21:28+09:00
 ---
 
 바다 위를 떠도는 나도  

@@ -11,6 +11,7 @@ lyric: ["권진아", "황현조"]
 arrangement: ["황현조"]
 youtube: "XXcYgBNgfgc"
 draft: "true"
+createAt: 2026-11-23T11:18:37+08:00
 ---
 
 오래전부터 들었던  

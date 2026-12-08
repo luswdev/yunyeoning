@@ -10,6 +10,7 @@ composition: ["이동혁", "이범훈", "Nobody But You", "Ayushy (THE HUB)", "I
 lyric: ["이동혁", "김혜정", "Ayushy (THE HUB)", "GESTURE", "Elum", "IRIS (Monotree)"]
 arrangement: ["이동혁", "이범훈"]
 youtube: "8-XjAXrS0bs"
+createAt: 2025-06-10T21:25:43+08:00
 ---
 
 {{< qwerinfo >}}

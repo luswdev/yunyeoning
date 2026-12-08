@@ -10,6 +10,7 @@ composition: ["유다빈"]
 lyric: ["이준형", "유다빈", "유명종"]
 arrangement: ["유다빈밴드"]
 youtube: "5RuPF0UV7U4"
+createAt: 2026-07-13T16:10:02+09:00
 ---
 
 서투른 파도가 부서지는  

@@ -11,6 +11,7 @@ composition: ["이등대"]
 lyric: ["이등대"]
 arrangement: ["리도어"]
 youtube: "1d3EGLknYSM"
+createAt: 2026-10-29T15:07:02+09:00
 ---
 
 새빨간 노을에 마음을 주었죠  

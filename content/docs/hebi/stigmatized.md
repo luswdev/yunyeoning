@@ -12,6 +12,7 @@ composition: ["김종천", "최철호"]
 lyric: ["김종천"]
 arrangement: ["이도형(AUG)", "편준원(AUG)"]
 youtube: "3KwLAoWdJWc"
+createAt: 2026-08-09T14:45:26+09:00
 ---
 
 메마른 두 입술 사이로  

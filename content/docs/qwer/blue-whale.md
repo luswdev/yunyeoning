@@ -12,6 +12,7 @@ composition: ["허준", "윤도현"]
 lyric: ["윤도현"]
 arrangement: ["김승준", "이범훈"]
 youtube: "h_S_Un3YoFo"
+createAt: 2025-10-07T17:53:12+08:00
 ---
 
 작은 연못에서 시작된 길  

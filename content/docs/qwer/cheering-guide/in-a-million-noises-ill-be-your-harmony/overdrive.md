@@ -7,6 +7,7 @@ weight: 4
 images: ["/docs/qwer/in-a-million-noises-ill-be-your-harmony/in-a-million-noises-ill-be-your-harmony.jpg"]
 youtube: "KB4D1StGxKk?start=161"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 저기 태양의 막이 오르고  

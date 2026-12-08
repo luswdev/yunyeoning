@@ -10,6 +10,7 @@ composition: ["한로로", "진동욱"]
 lyric: ["한로로"]
 arrangement: ["진동욱", "이새", "배도협", "유병현"]
 youtube: "RWMIDk2e2U4"
+createAt: 2026-07-23T15:08:40+09:00
 ---
 
 안기고 싶은 자들  

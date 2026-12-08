@@ -11,6 +11,7 @@ composition: ["제휘"]
 lyric: ["달총"]
 arrangement: ["제휘"]
 youtube: "6fOJkhs0jIU"
+createAt: 2026-08-05T19:33:45+09:00
 ---
 
 모두 잠든 밤  

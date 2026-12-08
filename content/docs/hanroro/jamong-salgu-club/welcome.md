@@ -10,6 +10,7 @@ composition: ["한로로", "Ryo"]
 lyric: ["한로로"]
 arrangement: ["Ryo"]
 youtube: "cp0eesd7h_w"
+createAt: 2025-08-06T11:28:07+08:00
 ---
 
 {{% alert icon=" " context="primary" centerText="yes" %}}

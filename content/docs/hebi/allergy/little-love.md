@@ -9,6 +9,7 @@ composition: ["柴山太朗"]
 lyric: ["柴山太朗"]
 arrangement: ["柴山太朗"]
 youtube: "dA-_wyToXhE"
+createAt: 2026-08-08T17:26:15+09:00
 ---
 
 <!-- 너에게 받은 추억과 온기가  -->

@@ -10,6 +10,7 @@ composition: ["권진아"]
 lyric: ["권진아"]
 arrangement: ["적재"]
 youtube: "CLR9dytvnmM"
+createAt: 2025-07-29T12:46:35+08:00
 ---
 
 나는 운이 좋았지  

@@ -24,6 +24,7 @@
             </title>
             <link>{{ .Permalink }}</link>
             <guid>{{ .Permalink }}</guid>
+            <lastMod>{{ .Params.lastMod.Format "2006-01-02T15:04:05" }}</lastMod>
             <breadcrumb>
                 {{- $titles := slice -}}
                 {{- range .Ancestors.Reverse -}}

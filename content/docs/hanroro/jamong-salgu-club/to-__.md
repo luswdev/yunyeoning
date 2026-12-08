@@ -10,6 +10,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["HAH"]
 youtube: "RuwWXZiR3AU"
+createAt: 2026-08-06T18:11:45+09:00
 ---
 
 매일 세상이 쥐여주던 어둠 끝에  

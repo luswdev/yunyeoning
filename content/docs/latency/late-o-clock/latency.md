@@ -11,6 +11,7 @@ lyric: ["dohun", "하은"]
 arrangement: ["EUGENE", "dohun", "이재호"]
 youtube: "qPWlHgx_Oc0"
 description: "主打歌"
+createAt: 2026-07-28T14:58:35+09:00
 ---
 
 시선에 익숙해져  

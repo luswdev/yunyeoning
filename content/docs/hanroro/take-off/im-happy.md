@@ -11,6 +11,7 @@ lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "gC2zA8NRzXk"
 description: "主打歌"
+createAt: 2025-08-07T14:22:02+08:00
 ---
 
 난 나의 어둠을 변명하려  

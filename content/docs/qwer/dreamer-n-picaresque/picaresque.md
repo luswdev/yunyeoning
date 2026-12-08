@@ -11,6 +11,7 @@ composition: ["이동혁", "김승준", "GESTURE", "ONE.KI", "IRIS (MonoTree)"]
 lyric: ["이동혁", "서효진", "GESTURE", "김혜정", "ONE.KI"]
 arrangement: ["이동혁", "김승준"]
 youtube: "ehsLHCltE6Q"
+createAt: 2026-10-12T16:24:24+09:00
 ---
 
 {{< qwerinfo >}}

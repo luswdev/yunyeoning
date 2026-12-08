@@ -11,6 +11,7 @@ composition: ["이동혁", "GESTURE", "Hey Farmer", "Ayushy (THE HUB)", "권애�
 lyric: ["이동혁", "이아희", "장나영", "김혜정", "GESTURE", "Elum"]
 arrangement: ["이동혁", "홍훈기"]
 youtube: "JFGRPgYeu38"
+createAt: 2026-08-09T17:54:18+09:00
 ---
 
 {{< qwerinfo >}}

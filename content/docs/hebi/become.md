@@ -11,6 +11,7 @@ composition: ["신용수", "Mollo", "Uday"]
 lyric: ["신용수", "한중월야"]
 arrangement: ["Mollo", "Uday"]
 youtube: "XPqXU3SfxdU"
+createAt: 2026-07-26T18:26:07+09:00
 ---
 
 조용히 스며든 바람  

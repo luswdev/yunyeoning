@@ -11,6 +11,7 @@ organize: 2020-05-03
 entertainment: 엠피엠지뮤직 (MPMG Music)
 images: ["/docs/touched/touched.webp"]
 links: ["home|https://mpmgmusic.com/touched", "yt|@touched_official", "ig|touched_official", "xcom|band_touched", "tk|@touched_official", "bs|touched"]
+createAt: 2026-07-10T16:05:45+09:00
 ---
 
 {{< membertable theme="#810000,#1a1a1a" titlePic="/docs/touched/touched.webp" >}}

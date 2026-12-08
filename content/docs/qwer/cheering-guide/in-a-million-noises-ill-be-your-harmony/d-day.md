@@ -7,6 +7,7 @@ weight: 5
 images: ["/docs/qwer/in-a-million-noises-ill-be-your-harmony/in-a-million-noises-ill-be-your-harmony.jpg"]
 youtube: "IH1D7o-NL3M"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 볼을 꼬집어 봤어  

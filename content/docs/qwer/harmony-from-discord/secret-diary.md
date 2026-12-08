@@ -10,6 +10,7 @@ composition: ["이동혁", "GESTURE"]
 lyric: ["이동혁", "GESTURE", "Elum"]
 arrangement: ["이동혁"]
 youtube: "MPK7oP1--4s"
+createAt: 2025-08-04T17:41:10+08:00
 ---
 
 오늘 날씨도 딱 취향이구  

@@ -11,6 +11,7 @@ lyric: ["현수"]
 arrangement: ["현수", "Ryo"]
 youtube: "awlTdqgNRf0"
 description: "主打歌"
+createAt: 2026-10-22T14:08:09+09:00
 ---
 
 이렇게 아플 수 있나  

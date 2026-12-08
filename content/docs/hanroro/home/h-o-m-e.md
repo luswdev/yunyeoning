@@ -11,6 +11,7 @@ lyric: ["한로로"]
 arrangement: ["진동욱", "이새", "배도협", "유병현", "Steven"]
 youtube: "U4-cz9NHQv4"
 description: "主打歌"
+createAt: 2025-08-06T14:20:23+08:00
 ---
 
 우린 여길 영원히 벗어날 수 없다고  

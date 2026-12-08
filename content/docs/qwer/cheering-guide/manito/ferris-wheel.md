@@ -7,6 +7,7 @@ weight: 5
 images: ["/docs/qwer/manito/manito.jpg"]
 youtube: "gZWNmyizUTU?start=2225"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 하루가 너무 빠른 기분이 드는 날  

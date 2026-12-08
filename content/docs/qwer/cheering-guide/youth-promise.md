@@ -8,6 +8,7 @@ weight: 12
 images: ["/docs/qwer/youth-promise.jpg"]
 youtube: "WMcOoxjiT88"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 **(喔伊! x8)**  

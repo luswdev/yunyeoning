@@ -10,6 +10,7 @@ composition: ["이동혁", "홍훈기", "GESTURE", "ONE.KI", "이아희"]
 lyric: ["이동혁", "ONE.KI", "GESTURE"]
 arrangement: ["이동혁", "이범훈", "홍훈기"]
 youtube: "YCaTtV9zu6A"
+createAt: 2025-06-11T20:37:17+08:00
 ---
 
 볼을 꼬집어 봤어  

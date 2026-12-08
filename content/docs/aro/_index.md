@@ -10,6 +10,7 @@ fandom: 아로마
 fandomTheme: "#B0DAB9, #FFAFBD"
 images: ["/docs/aro/aro.webp"]
 links: ["yt|@jeongaro", "yt|@arolive8375|live", "ig|jeongaro_o", "thr|@jeongaro_o", "xcom|jeongaro_o", "fb|AroCarve", "sc|aro_o", "tk|@jeongaro", "nb|jeongaromusic", "nc|jeongaro"]
+createAt: 2026-08-05T14:45:50+09:00
 ---
 
 {{< membertable title=false theme="#B0DAB9,#FFAFBD" primaryTheme="#4e2921" titlePic="/docs/aro/aro.webp" >}}

@@ -11,6 +11,7 @@ composition: ["한로로", "Ryo"]
 lyric: ["한로로"]
 arrangement: ["한로로", "Ryo"]
 youtube: "qrzKsS-4lZo"
+createAt: 2026-07-29T16:22:58+09:00
 ---
 
 모두가 쉬운 마음으로  

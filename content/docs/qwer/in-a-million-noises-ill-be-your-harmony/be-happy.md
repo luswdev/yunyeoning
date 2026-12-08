@@ -10,6 +10,7 @@ composition: ["이동혁", "김승준", "GESTURE", "샤넌 배", "홍지혜"]
 lyric: ["이동혁", "김혜정", "GESTURE", "샤넌 배", "Elum"]
 arrangement: ["이동혁", "김승준"]
 youtube: "PRH8JkIe0Ho"
+createAt: 2025-06-10T13:30:53+08:00
 ---
 
 {{< qwerinfo >}}

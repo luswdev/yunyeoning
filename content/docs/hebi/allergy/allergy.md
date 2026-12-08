@@ -10,6 +10,7 @@ composition: ["PAPRIKAA", "BrotherSu", "임정우"]
 lyric: ["FLAME", "nodresscode"]
 arrangement: ["임정우", "PAPRIKAA"]
 youtube: "dA-_wyToXhE?si=Qs0IlYFO14APKcuY&start=180"
+createAt: 2026-08-08T18:26:06+09:00
 ---
 
 <!-- 같은 말을 몇 번이고 스스로에게 되뇌며 -->

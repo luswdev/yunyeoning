@@ -12,6 +12,7 @@ lyric: ["한태인"]
 arrangement: ["한태인", "김진호", "최선용"]
 youtube: "l-fuGuhh0h0"
 draft: true
+createAt: 2026-12-03T20:34:40+08:00
 ---
 
 단지 그뿐일지 모릅니다  

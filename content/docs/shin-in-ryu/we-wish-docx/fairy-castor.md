@@ -10,6 +10,7 @@ composition: ["신온유"]
 lyric: ["신온유"]
 arrangement: ["신온유", "하형언", "문정환"]
 youtube: "XLrVTQ_KuTM"
+createAt: 2026-12-03T21:42:34+08:00
 ---
 
 지나칠 수 없는 날이 있어요  

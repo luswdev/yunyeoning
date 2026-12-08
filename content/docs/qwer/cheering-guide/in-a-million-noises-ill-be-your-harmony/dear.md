@@ -8,6 +8,7 @@ images: ["/docs/qwer/in-a-million-noises-ill-be-your-harmony/in-a-million-noises
 youtube: "6nLIeAkjb_E"
 description: "官方應援法"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 **홍지혜! (洪紀嘿!)  

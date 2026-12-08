@@ -12,6 +12,7 @@ lyric: ["윤종신"]
 arrangement: ["나원주"]
 youtube: "OmROfO8VGdk"
 description: "月刊 11月號"
+createAt: 2026-07-27T01:33:18+09:00
 ---
 
 이제 괜찮니  

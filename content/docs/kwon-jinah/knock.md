@@ -11,6 +11,7 @@ composition: ["권진아"]
 lyric: ["권진아"]
 arrangement: ["박문치"]
 youtube: "Nshj8Gc1cVs"
+createAt: 2025-08-01T15:20:36+08:00
 ---
 
 아무리 생각해도 그때 우린  

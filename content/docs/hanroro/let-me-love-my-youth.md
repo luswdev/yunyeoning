@@ -11,6 +11,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "pNi9PjmbUrI"
+createAt: 2025-07-11T14:40:06+08:00
 ---
 
 얼어붙은 마음에  

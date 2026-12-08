@@ -10,6 +10,7 @@ composition: ["조원상", "EUGENE", "이도훈", "O.YEON", "최영훈"]
 lyric: ["조원상", "이도훈"]
 arrangement: ["조원상", "EUGENE", "이도훈", "O.YEON", "최영훈", "이재호"]
 youtube: "arRBjV-PRMk"
+createAt: 2026-08-07T18:37:54+09:00
 ---
 
 이젠 깨어나  

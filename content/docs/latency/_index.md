@@ -10,6 +10,7 @@ date: 2026-01-08
 entertainment: 오디너리 레코즈 (Oddinary Records)
 images: ["/docs/latency/latency-v2.svg"]
 links: ["yt|@LATENCY_official", "ig|latency_official", "xcom|LATENCYOFFICIAL", "tk|@latency_official", "bz|latency"]
+createAt: 2026-07-28T14:58:16+09:00
 ---
 
 {{< membertable theme="#fff,#1ad9ff" primaryTheme="#1ad9ff" titlePic="/docs/latency/latency-white.svg" >}}

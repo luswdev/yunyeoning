@@ -11,6 +11,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "4SrrieLwsOI"
+createAt: 2026-08-06T17:33:42+09:00
 ---
 
 난 모든 걸 멈춰 세울래  

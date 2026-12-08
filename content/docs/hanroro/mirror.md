@@ -11,6 +11,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "_TnsZ71zaxU"
+createAt: 2026-08-06T19:10:02+09:00
 ---
 
 어젯밤 걱정을 너무 마셨더니  

@@ -11,6 +11,7 @@ composition: ["권진아", "윤석철"]
 lyric: ["권진아", "유희열"]
 arrangement: ["유희열"]
 youtube: "OARgsIKS8VU"
+createAt: 2025-07-29T14:13:52+08:00
 ---
 
 하루 종일 엉망이었었어  

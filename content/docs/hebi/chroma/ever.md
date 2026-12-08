@@ -11,6 +11,7 @@ composition: ["조원상", "EUGENE", "이도훈", "O.YEON", "최영훈"]
 lyric: ["조원상", "이도훈", "Hebi"]
 arrangement: ["조원상", "EUGENE", "이도훈", "O.YEON", "최영훈"]
 youtube: "_0f5FjEQzsg"
+createAt: 2026-08-05T18:36:56+09:00
 ---
 
 남아있던 나를 떠나  

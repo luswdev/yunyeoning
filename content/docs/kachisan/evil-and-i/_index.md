@@ -9,4 +9,5 @@ date: 2025-08-28
 entertainment: 까치산 (KACHISAN)
 publisher: 까치산 (KACHISAN)
 images: ["/docs/kachisan/evil-and-i/evil-and-i.jpg"]
+createAt: 2026-11-16T16:02:48+09:00
 ---

@@ -10,6 +10,7 @@ composition: ["이동혁", "홍훈기", "NOMASGOOD(BADX)", "GESTURE", "AYUSHY(TH
 lyric: ["이동혁", "김혜정", "GESTURE", "NOMASGOOD(BADX)", "이아희", "이시연", "장나영", "홍지혜"]
 arrangement: ["이동혁"]
 youtube: "g20sz4HZ5Qc"
+createAt: 2026-06-02T14:34:57+09:00
 ---
 
 하고픈 건 다  

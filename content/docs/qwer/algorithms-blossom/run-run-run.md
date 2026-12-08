@@ -11,6 +11,7 @@ lyric: ["SUMIN"]
 arrangement: ["SUMIN"]
 youtube: "txAakIbx4lA"
 draft: true
+createAt: 2026-11-23T11:18:37+08:00
 ---
 
 {{< qwerinfo only=qw >}}

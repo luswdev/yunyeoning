@@ -11,6 +11,7 @@ composition: ["채도현", "윤민"]
 lyric: ["윤민", "채도현"]
 arrangement: ["터치드"]
 youtube: "PXJob1OaGkc"
+createAt: 2026-07-10T16:06:04+09:00
 ---
 
 저 멀리 기다리는  

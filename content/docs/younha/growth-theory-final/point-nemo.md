@@ -11,6 +11,7 @@ lyric: ["윤하"]
 arrangement: ["JEWNO"]
 youtube: "GCKSrC6XVOk"
 description: "主打歌"
+createAt: 2025-02-26T11:39:37+08:00
 ---
 
 마음을 좀 편히 먹어도 될걸  

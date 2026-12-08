@@ -11,6 +11,7 @@ composition: ["이승윤", "조희원", "지용희", "이정원"]
 lyric: ["이승윤"]
 arrangement: ["이승윤", "조희원", "지용희", "이정원"]
 youtube: "1m9gGoRYfIA"
+createAt: 2026-11-15T00:42:03+09:00
 ---
 
 이건 비밀이야  

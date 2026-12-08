@@ -10,6 +10,7 @@ composition: ["이동혁", "홍훈기", "Elum", "GESTURE", "Shannon", "홍지혜
 lyric: ["이동혁", "김혜정", "이시연", "GESTURE"]
 arrangement: ["이동혁", "홍훈기"]
 youtube: "XSQctvZ0Hks"
+createAt: 2026-08-09T16:21:34+09:00
 ---
 
 {{< qwerinfo only="wr" >}}

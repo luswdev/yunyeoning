@@ -11,6 +11,7 @@ composition: ["한로로", "다운 (Dvwn)", "Ryo"]
 lyric: ["한로로"]
 arrangement: ["Ryo"]
 youtube: "Tos8R9Tcem8"
+createAt: 2026-07-10T15:39:44+09:00
 ---
 
 깊은 숨을 뱉으면  

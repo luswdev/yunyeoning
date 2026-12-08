@@ -8,6 +8,7 @@ images: ["/docs/qwer/algorithms-blossom/algorithms-blossom.jpg"]
 description: "官方應援法"
 youtube: "i2fkN1WX1n0"
 cheeringHighlightFg: "#2fa1c2"
+createAt: 2026-11-20T17:17:52+09:00
 ---
 
 **어쩌다 고작 그 마음도 못 참고  

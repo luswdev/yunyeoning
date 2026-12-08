@@ -10,6 +10,7 @@ composition: ["Brian Cho", "Willemijin May"]
 lyric: ["권진아"]
 arrangement: ["Brian Cho"]
 youtube: "cOLt3C_mFJ8"
+createAt: 2025-07-18T10:46:09+08:00
 ---
 
 발걸음이 멈춰 선  

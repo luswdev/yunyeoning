@@ -12,6 +12,7 @@ lyric: ["Chase (NEWTYPE)", "쥬피 (Juffie)"]
 arrangement: ["Add Blessed (NEWTYPE)", "REIDD (NEWTYPE)", "Minhyeok (NEWTYPE)"]
 youtube: "ggf1HbQ1OSs"
 aliases: ["/docs/latency/flight-mode/"]
+createAt: 2026-11-21T15:18:13+09:00
 ---
 
 힘껏 뛰어도 벼룩 하나  

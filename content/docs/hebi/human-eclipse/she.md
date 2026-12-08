@@ -10,6 +10,7 @@ composition: ["박성일"]
 lyric: ["이주엽"]
 arrangement: ["엉클샘"]
 youtube: "PVKCsYOk8ts"
+createAt: 2026-08-08T15:35:46+09:00
 ---
 
 어디에서 나 길을 잃었나  

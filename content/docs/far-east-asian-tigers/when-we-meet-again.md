@@ -11,6 +11,7 @@ composition: ["명지수"]
 lyric: ["명지수"]
 arrangement: ["명지수", "공동민", "연광모", "강용혁", "김하나"]
 youtube: "9mrICEntyYs"
+createAt: 2026-08-05T15:25:41+09:00
 ---
 
 내가 만약 그때를 기억하지 못해  

@@ -10,6 +10,7 @@ composition: ["이동혁", "N MORE", "HEON SEO", "ONE.KI"]
 lyric: ["이동혁", "GESTURE", "김혜정", "이아희", "ONE.KI"]
 arrangement: ["이동혁", "N MORE"]
 youtube: "bHdGm2cO4s0"
+createAt: 2026-08-09T15:23:06+09:00
 ---
 
 {{< qwerinfo >}}

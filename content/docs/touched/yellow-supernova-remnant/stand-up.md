@@ -10,6 +10,7 @@ composition: ["채도현", "윤민", "D.on"]
 lyric: ["윤민", "채도현"]
 arrangement: ["터치드"]
 youtube: "_lVhucVnMGY"
+createAt: 2026-07-11T15:19:59+09:00
 ---
 
 음 지루한  

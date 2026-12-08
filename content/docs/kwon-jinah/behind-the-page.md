@@ -11,6 +11,7 @@ composition: ["권순관"]
 lyric: ["서지음"]
 arrangement: ["권영찬", "권순관"]
 youtube: "BLUOsTosCsA"
+createAt: 2025-07-16T13:37:01+08:00
 ---
 
 좁은 골목길은 또 하염없이 멀어져  

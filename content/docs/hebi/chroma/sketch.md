@@ -10,6 +10,7 @@ composition: ["조원상", "EUGENE", "이도훈", "최영훈"]
 lyric: ["조원상"]
 arrangement: ["EUGENE", "이도훈", "최영훈"]
 youtube: "cF6AjcJPmLE"
+createAt: 2026-08-07T18:06:14+09:00
 ---
 
 기타줄이 괜히 혼자 울리는 소리가  

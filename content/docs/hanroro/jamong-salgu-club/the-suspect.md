@@ -10,6 +10,7 @@ composition: ["한로로", "Ryo"]
 lyric: ["한로로"]
 arrangement: ["Ryo"]
 youtube: "dS-DsFy1xEk"
+createAt: 2026-08-06T17:56:34+09:00
 ---
 
 죽어가던 그녀를 안았어요  

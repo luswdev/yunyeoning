@@ -11,6 +11,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "eERmo7trq4k"
+createAt: 2026-07-29T20:32:07+09:00
 ---
 
 빙글빙글 돌아가는 세상 속에서  

@@ -10,6 +10,7 @@ lyric: ["윤하"]
 arrangement: ["JEWNO", "SHAUN"]
 youtube: "BBdC1rl5sKY"
 description: "主打歌"
+createAt: 2025-02-26T16:04:11+08:00
 ---
 
 생각이 많은 건 말이야  

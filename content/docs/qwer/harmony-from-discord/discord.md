@@ -11,6 +11,7 @@ lyric: ["이동혁", "GESTURE", "Elum"]
 arrangement: ["이동혁", "홍훈기", "BuildingOwner"]
 youtube: "WGm2HmXeeRI"
 description: "主打歌"
+createAt: 2025-08-04T16:56:11+08:00
 ---
 
 딱 하나만 물어볼게 넌  

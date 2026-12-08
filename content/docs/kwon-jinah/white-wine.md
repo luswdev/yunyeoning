@@ -11,6 +11,7 @@ composition: ["권진아"]
 lyric: ["권진아"]
 arrangement: ["덩크"]
 youtube: "pI8ivNejRHo"
+createAt: 2025-09-05T10:43:21+08:00
 ---
 
 넌 너무 해로워 내게  

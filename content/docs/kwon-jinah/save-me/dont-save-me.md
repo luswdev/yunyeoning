@@ -11,6 +11,7 @@ lyric: ["권진아"]
 arrangement: ["황현조"]
 youtube: "6L1tBi09eRw"
 draft: "true"
+createAt: 2026-11-23T11:18:37+08:00
 ---
 
 세상의 끝이 오고 있나 봐  

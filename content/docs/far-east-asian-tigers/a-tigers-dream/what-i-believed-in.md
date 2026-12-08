@@ -12,6 +12,7 @@ arrangement: ["극동아시아타이거즈"]
 youtube: "W2moOcV1Dx0"
 description: "主打歌"
 draft: true
+createAt: 2026-11-23T11:18:37+08:00
 ---
 
 언제부터 인지도 모르게 이렇게  

@@ -10,6 +10,7 @@ composition: ["최선율", "최운율", "이도형(AUG)"]
 lyric: ["최운율", "최선율"]
 arrangement: ["최선율", "이도형(AUG)", "황수훈"]
 youtube: "kAb9_6DVwnQ"
+createAt: 2026-07-26T16:15:36+09:00
 ---
 
 유난히 높게 느껴진 하늘  

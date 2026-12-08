@@ -11,6 +11,7 @@ composition: ["한로로"]
 lyric: ["한로로"]
 arrangement: ["Ryo"]
 youtube: "4JwkYsfKRKM"
+createAt: 2026-07-30T14:46:49+09:00
 ---
 
 모르겠어  

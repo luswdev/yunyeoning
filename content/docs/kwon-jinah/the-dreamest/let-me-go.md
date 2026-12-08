@@ -11,6 +11,7 @@ lyric: ["권진아"]
 arrangement: ["권영찬"]
 youtube: "FPlOfqiKD64"
 description: "主打歌"
+createAt: 2025-06-09T13:17:41+08:00
 ---
 
 고요히 고요히 더  

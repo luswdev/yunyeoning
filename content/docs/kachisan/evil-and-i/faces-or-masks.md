@@ -10,6 +10,7 @@ composition: ["한태인", "김진호"]
 lyric: ["한태인"]
 arrangement: ["한태인", "김진호", "최선용"]
 youtube: "iErTvDpDA5I"
+createAt: 2026-11-16T16:02:48+09:00
 ---
 
 어쩔 수 없이 쏟아지는 눈물은  

@@ -11,6 +11,7 @@ lyric: ["권진아"]
 arrangement: ["홍소진"]
 youtube: "jvcyi1qqMCo"
 description: "主打歌"
+createAt: 2025-06-02T21:08:23+08:00
 ---
 
 어떻게 지냈어  

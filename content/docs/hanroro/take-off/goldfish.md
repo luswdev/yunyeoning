@@ -11,6 +11,7 @@ lyric: ["한로로"]
 arrangement: ["이새"]
 youtube: "dAgY7zUqd8E"
 description: "主打歌"
+createAt: 2025-08-07T14:51:39+08:00
 ---
 
 날 부쉈다  

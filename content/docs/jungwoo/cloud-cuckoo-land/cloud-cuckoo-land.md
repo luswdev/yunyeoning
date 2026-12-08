@@ -11,6 +11,7 @@ lyric: ["정우"]
 arrangement: ["안다영"]
 youtube: "f6vPwqA0lUY"
 description: "主打歌"
+createAt: 2026-07-24T18:46:24+09:00
 ---
 
 다 의미 없어  

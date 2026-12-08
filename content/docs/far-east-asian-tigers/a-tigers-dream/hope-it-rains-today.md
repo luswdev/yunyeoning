@@ -10,6 +10,7 @@ composition: ["명지수"]
 lyric: ["명지수"]
 arrangement: ["극동아시아타이거즈"]
 youtube: "W2moOcV1Dx0"
+createAt: 2026-08-05T15:54:45+09:00
 ---
 
 맑은 하늘에 하얀 구름에  

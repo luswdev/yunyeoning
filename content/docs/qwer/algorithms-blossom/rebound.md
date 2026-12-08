@@ -10,6 +10,7 @@ composition: ["이동혁", "김혜정"]
 lyric: ["이동혁", "Elum", "GESTURE", "한아영"]
 arrangement: ["이동혁", "한아영", "김승준"]
 youtube: "5kf41s91RE8"
+createAt: 2025-05-25T23:45:13+08:00
 ---
 
 {{< qwerinfo only="er" >}}

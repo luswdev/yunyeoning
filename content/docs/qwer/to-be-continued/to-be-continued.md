@@ -11,6 +11,7 @@ composition: ["이동혁", "이범훈", "GESTURE", "Elum"]
 lyric: ["이동혁", "샤넌 배", "김혜정", "솔희"]
 arrangement: ["이범훈", "이동혁"]
 youtube: vSLLDiOZPz8
+createAt: 2026-08-15T15:36:57+09:00
 ---
 
 <!-- 투명한 세계에 있는 기분이야 -->

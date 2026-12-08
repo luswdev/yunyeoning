@@ -11,6 +11,7 @@ composition: ["Jamie Silence"]
 lyric: ["Jamie Silence"]
 arrangement: ["Jamie Silence"]
 youtube: "wzd3oLw2uqA"
+createAt: 2026-08-07T17:40:53+09:00
 ---
 
 (뛰어!)  

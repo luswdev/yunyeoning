@@ -11,6 +11,7 @@ composition: ["이동혁", "김승준", "GESTURE", "샤넌 배", "Elum", "ONE.KI
 lyric: ["이동혁", "GESTURE", "김혜정"]
 arrangement: ["김승준", "이동혁"]
 youtube: TcMV9YeT9Sw
+createAt: 2026-08-15T16:48:04+09:00
 ---
 
 {{< qwerinfo >}}

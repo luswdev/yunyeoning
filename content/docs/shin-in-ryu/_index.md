@@ -11,6 +11,7 @@ entertainment: RAFTERS
 fandom: 파랑새
 images: ["/docs/shin-in-ryu/shin-in-ryu.webp"]
 links: ["home|https://shininryu-sandcastle.stibee.com/", "ig|shin_in_ryu", "yt|@shin_in_ryu", "xcom|hi_shininryu"]
+createAt: 2026-12-03T21:42:34+08:00
 ---
 
 {{< membertable theme="#080a16" titlePic="/docs/shin-in-ryu/shin-in-ryu.webp" >}}

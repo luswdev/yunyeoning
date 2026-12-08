@@ -11,6 +11,7 @@ lyric: ["이동혁", "GESTURE", "김혜정", "Elum", "이아희"]
 arrangement: ["이동혁", "한아영"]
 youtube: "ImuWa3SJulY"
 description: "主打歌"
+createAt: 2025-06-12T15:40:40+08:00
 ---
 
 {{< qwerinfo only="wr" >}}

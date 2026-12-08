@@ -11,6 +11,7 @@ composition: ["명지수"]
 lyric: ["명지수"]
 arrangement: ["명지수", "공동민", "연광모", "강용혁", "김하나"]
 youtube: "-1BxHUDkxxA"
+createAt: 2026-08-05T16:28:03+09:00
 ---
 
 먼 길을 떠나야 하는 나는  

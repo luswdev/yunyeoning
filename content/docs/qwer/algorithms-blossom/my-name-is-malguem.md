@@ -12,6 +12,7 @@ arrangement: ["Pop Time", "Daily", "Likey", "소연 (i-dle)"]
 youtube: "AlirzLFEHUI"
 description: "主打歌"
 draft: true
+createAt: 2026-11-23T11:18:37+08:00
 ---
 
 {{< qwerinfo >}}
