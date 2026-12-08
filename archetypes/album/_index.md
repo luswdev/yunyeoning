@@ -9,4 +9,5 @@ weight:
 images: []
 entertainment:
 publisher:
+createAt: {{ .Date }}
 ---

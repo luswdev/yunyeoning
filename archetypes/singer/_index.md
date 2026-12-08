@@ -16,4 +16,5 @@ fandomTheme:
 images: []
 links: []
 milestones:
+createAt: {{ .Date }}
 ---
