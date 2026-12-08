@@ -1,13 +1,15 @@
 ---
 layout: "song-view"
-title: '{{ replace .File.ContentBaseName "-" " " | title }}'
-subtitle:
+title:
+subtitle: []
 icon: "genres"
 weight:
 date:
 images: []
-composition:
-lyric:
-arrangement:
+composition: []
+lyric: []
+arrangement: []
 youtube:
+description:
+createAt:
 ---
