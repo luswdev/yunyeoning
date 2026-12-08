@@ -99,3 +99,8 @@ $container-max-widths: (
 
 // Mermaid
 @import "custom/plugins/mermaid/mermaid";
+
+// waline
+{{ if .Site.Params.comments.waline -}}
+@import "custom/plugins/comments/waline";
+{{ end }}

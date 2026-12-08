@@ -112,6 +112,9 @@
                                                 </div>
                                                 {{- end -}}
                                             </div>
+                                            {{ if and .IsPage (ne .Params.comments false) }}
+                                                {{- partial (printf "%s/%s" ($.Scratch.Get "pathName") "waline.html") . -}}
+                                            {{ end }}
                                             <div>
                                                 {{- partial (printf "%s/%s" ($.Scratch.Get "pathName") "doc-nav.html") . -}}
                                             </div>

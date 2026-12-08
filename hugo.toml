@@ -93,3 +93,6 @@ enableGitInfo = true
 
     [params.sponsor]
         ko_fi = "luswdev"
+
+    [params.comments]
+        waline = "https://waline.yunyeoening.workers.dev/"

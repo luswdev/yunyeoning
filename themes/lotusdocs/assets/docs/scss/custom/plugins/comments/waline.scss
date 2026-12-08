@@ -1,0 +1,23 @@
+#waline {
+    --waline-active-color: var(--primary-400);
+    --waline-theme-color: var(--primary);
+    --waline-bg-color-light: var(--dark-alt);
+    --waline-bg-color: var(--body-bg);
+
+    margin-top: 2rem;
+
+    [data-waline] {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .wl-comment {
+        order: 1;
+        margin-top: 1.5rem;
+        margin-bottom: 0;
+    }
+
+    .wl-meta-foot {
+        order: 2;
+    }
+}
