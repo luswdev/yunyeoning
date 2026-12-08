@@ -29,12 +29,12 @@ images: []
 [![](https://yunyeoning.co.kr/docs/younha/y-holics.png)](/docs/younha/)
 [![](https://yunyeoning.co.kr/docs/lee-seung-yoon/lee-seung-yoon.png)](/docs/lee-seung-yoon/)
 [![](https://yunyeoning.co.kr/docs/hebi/hebi.png)](/docs/hebi/)
-[![](https://yunyeoning.co.kr/docs/redoor/redoor.svg)](/docs/redoor/)
+[![](https://yunyeoning.co.kr/docs/redoor/redoor.svg?v=1)](/docs/redoor/)
 [![](https://yunyeoning.co.kr/docs/ydbb/ydbb.svg)](/docs/ydbb/)
 [![](https://yunyeoning.co.kr/docs/touched/touched.webp)](/docs/touched/)
 [![](https://yunyeoning.co.kr/docs/far-east-asian-tigers/far-east-asian-tigers.webp)](/docs/far-east-asian-tigers/)
-[![](https://yunyeoning.co.kr/docs/latency/latency-v2.svg)](/docs/latency/)
-[![](https://yunyeoning.co.kr/docs/aiweo/aiweo-white.svg)](/docs/aiweo/)
+[![](https://yunyeoning.co.kr/docs/latency/latency-v2.svg?v=1)](/docs/latency/)
+[![](https://yunyeoning.co.kr/docs/aiweo/aiweo-white.svg?v=1)](/docs/aiweo/)
 
 # 去過的一些...
 
