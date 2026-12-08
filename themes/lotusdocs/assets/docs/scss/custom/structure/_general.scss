@@ -48,15 +48,14 @@ img {
     min-height: calc(100vh - 70px - 80px - 32px - 94px);
 
     .funny {
-        font-size: 5.5rem;
-        color: var(--primary);
+        width: 13.75rem;
     }
 
     @media (max-width: 767px) {
         min-height: calc(100vh - 241px);
 
         .funny {
-            font-size: 4.25rem;
+            width: 8.75rem;
         }
     }
 
