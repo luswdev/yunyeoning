@@ -11,3 +11,7 @@ images: []
 此網站的所有歌詞皆由本站作者 유년잉 (@yunyeoning) 所翻譯，若需轉載無需詢問，唯請註明出處: [YN/K-POP 歌詞翻譯站](https://kr.lusw.dev/docs/)
 
 若有其他問題，歡迎來信或於各大社群媒體上詢問！
+
+
+![BML2025](/images/cc/by-sa.svg)  
+(本站採用 [CC-BY-SA](https://tw.creativecommons.net/home-page/))

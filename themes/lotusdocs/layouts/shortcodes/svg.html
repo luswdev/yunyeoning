@@ -1,0 +1,3 @@
+{{- with resources.Get (.Get "src") -}}
+    {{ .Content | safeHTML }}
+{{- end -}}
