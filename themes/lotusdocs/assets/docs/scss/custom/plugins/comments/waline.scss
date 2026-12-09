@@ -18,11 +18,13 @@
 
         .wl-panel {
             border: 1px solid var(--waline-border-color);
+            border-radius: .375em;
             margin: 0;
         }
     }
 
     .wl-meta-foot {
-        order: 2;
+        display: none;
+        // order: 2;
     }
 }

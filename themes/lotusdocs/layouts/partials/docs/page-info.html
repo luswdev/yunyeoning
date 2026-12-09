@@ -1,25 +1,25 @@
 
 
-<div class="gitinfo d-flex flex-wrap justify-content-start align-items-start flex-column opacity-85 {{ if or .Site.Params.docs.lastMod -}}pt-3{{ else }}visually-hidden{{ end }}">
+<div class="gitinfo d-flex flex-wrap justify-content-end align-items-end flex-column opacity-85 {{ if or .Site.Params.docs.lastMod -}}pt-1{{ else }}visually-hidden{{ end }} text-muted">
     {{ with .Params.createAt }}
     <div id="create-at" class="mt-1">
-        <p class="mb-0 fw-semibold">
-            <span class="material-icons size-20 align-text-bottom opacity-75">calendar_today</span>
+        <p class="mb-0 fw-semibold d-flex align-items-end">
             建立於
             <span>
                 {{ . | time.AsTime | dateFormat "2006年 1月 2日" }}
             </span>
+            <span class="material-icons size-20 align-text-bottom opacity-75">calendar_today</span>
         </p>
     </div>
     {{ end }}
     {{ if .Site.Params.docs.lastMod | default false -}}
     <div id="last-modified" class="mt-1">
-        <p class="mb-0 fw-semibold">
-            <span class="material-icons size-20 align-text-bottom opacity-75">history</span>
+        <p class="mb-0 fw-semibold d-flex align-items-end">
             最後更新於
             <span id="relativetime" data-authdate="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
                 {{ .Lastmod.Format "02 Jan 2006, 15:04 MST" }}
             </span>
+            <span class="material-icons size-20 align-text-bottom opacity-75">history</span>
         </p>
     </div>
     {{ end }}
