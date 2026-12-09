@@ -4,7 +4,7 @@ title: "극동아시아타이거즈"
 subtitle: ["Far East Asian Tigers"]
 description: ["명지수", "Myoung Jisu", "공격", "Attack", "공동민", "연광모", "Yeon Gwangmo", "Luke Kang", "강용혁"]
 icon: artist
-weight: 15
+weight: 5
 date: 2019-01-24
 fandom: 극단이
 images: ["/docs/far-east-asian-tigers/far-east-asian-tigers.webp"]

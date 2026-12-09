@@ -5,7 +5,7 @@ subtitle: ["潤荷", "Younha"]
 keywords: ["고윤하", "高潤荷"]
 description:
 icon: artist
-weight: 5
+weight: 15
 debutKR: 2006-12-17
 debutJP: 2004-09-01
 entertainment: 無
