@@ -1,7 +1,7 @@
 ---
 weight: 999
 title: "許願池"
-description: "소원을 말해봐!"
+subtitle: ["소원을 말해봐!"]
 icon: "article"
 date: "2026-12-08T23:09:43+08:00"
 createAt: "2026-12-08T23:09:43+08:00"
