@@ -2,8 +2,8 @@
 
 <div class="gitinfo d-flex flex-wrap justify-content-end align-items-end flex-column opacity-85 {{ if or .Site.Params.docs.lastMod -}}pt-1{{ else }}visually-hidden{{ end }} text-muted">
     {{ with .Params.createAt }}
-    <div id="create-at" class="mt-1">
-        <p class="mb-0 fw-semibold d-flex align-items-end">
+    <div id="create-at">
+        <p class="mb-0 fw-lighter d-flex align-items-end">
             建立於
             <span>
                 {{ . | time.AsTime | dateFormat "2006年 1月 2日" }}
@@ -13,8 +13,8 @@
     </div>
     {{ end }}
     {{ if .Site.Params.docs.lastMod | default false -}}
-    <div id="last-modified" class="mt-1">
-        <p class="mb-0 fw-semibold d-flex align-items-end">
+    <div id="last-modified">
+        <p class="mb-0 fw-lighter d-flex align-items-end">
             最後更新於
             <span id="relativetime" data-authdate="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
                 {{ .Lastmod.Format "02 Jan 2006, 15:04 MST" }}
