@@ -35,6 +35,11 @@
                     > hr, h4 {
                         display: none;
                     }
+
+                    :has(.wl-header) & {
+                        border-radius: 0 0 .375em .375em;
+                        border-top: 0;
+                    }
                 }
 
                 .wl-header {
