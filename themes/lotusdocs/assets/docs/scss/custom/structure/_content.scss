@@ -642,4 +642,13 @@ h4 {
 
 .docs-content .gitinfo {
     font-size: .8rem;
+
+    > div {
+        display: flex;
+
+        &:not(:last-child)::after {
+            content: "·";
+            margin: 0 .25rem;
+        }
+    }
 }

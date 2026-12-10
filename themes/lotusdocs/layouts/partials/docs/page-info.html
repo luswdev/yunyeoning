@@ -1,34 +1,34 @@
 
 
-<div class="gitinfo d-flex flex-wrap justify-content-end align-items-end flex-column opacity-85 {{ if or .Site.Params.docs.lastMod -}}pt-1{{ else }}visually-hidden{{ end }} text-muted">
+<div class="gitinfo d-flex flex-wrap justify-content-end align-items-end opacity-85 {{ if or .Site.Params.docs.lastMod -}}pt-1{{ else }}visually-hidden{{ end }} text-muted">
     {{ with .Params.createAt }}
     <div id="create-at">
-        <p class="mb-0 fw-lighter d-flex align-items-end">
-            建立於
+        <p class="mb-0 fw-lighter d-flex align-items-end gap-1">
             <span>
                 {{ . | time.AsTime | dateFormat "2006年 1月 2日" }}
             </span>
-            <span class="material-icons size-20 align-text-bottom opacity-75">calendar_today</span>
+            發表
+            <!-- <span class="material-icons size-20 align-text-bottom opacity-75">calendar_today</span> -->
         </p>
     </div>
     {{ end }}
     {{ if .Site.Params.docs.lastMod | default false -}}
     <div id="last-modified">
-        <p class="mb-0 fw-lighter d-flex align-items-end">
-            最後更新於
+        <p class="mb-0 fw-lighter d-flex align-items-end gap-1">
+            最後更新
             <span id="relativetime" data-authdate="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
                 {{ .Lastmod.Format "02 Jan 2006, 15:04 MST" }}
             </span>
-            <span class="material-icons size-20 align-text-bottom opacity-75">history</span>
+            <!-- <span class="material-icons size-20 align-text-bottom opacity-75">history</span> -->
         </p>
     </div>
     {{ end }}
     {{ if .Site.Params.docs.viewCounter | default false -}}
     <div id="view-counter">
-        <p class="mb-0 fw-lighter d-flex align-items-end">
+        <p class="mb-0 fw-lighter d-flex align-items-end gap-1">
             總瀏覽數
-            <span id="view-counter-target" class="ps-1"></span>
-            <span class="material-icons size-20 align-text-bottom opacity-75">query_stats</span>
+            <span id="view-counter-target"></span>
+            <!-- <span class="material-icons size-20 align-text-bottom opacity-75">query_stats</span> -->
         </p>
     </div>
     {{ end }}
