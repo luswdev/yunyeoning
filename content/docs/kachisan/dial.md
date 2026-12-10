@@ -12,7 +12,6 @@ arrangement: ["한태인", "김진호", "최선용"]
 youtube: "W4UZRUAh72k"
 description: "單曲"
 createAt: 2026-12-09T19:59:26+08:00
-draft: true
 ---
 
 아무 일도 하지 않은 걸 알고 있어도  
