@@ -2,7 +2,7 @@
 title: "版權聲明"
 subtitle: ["저작권안내"]
 description: ""
-icon: "article"
+icon: "copyright"
 weight: 99
 date: 2025-02-26
 images: []

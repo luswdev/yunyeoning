@@ -2,7 +2,7 @@
 title: "本站介紹"
 subtitle: ["사이트소개"]
 description: ""
-icon: "article"
+icon: "web"
 weight: 1
 date: 2025-02-26
 images: []

@@ -2,7 +2,7 @@
 title: "關於譯者"
 subtitle: ["번역자소개"]
 description: ""
-icon: "article"
+icon: "location_away"
 weight: 2
 date: 2025-02-26
 images: []
