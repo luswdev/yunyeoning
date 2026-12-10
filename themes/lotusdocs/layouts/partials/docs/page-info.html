@@ -23,4 +23,13 @@
         </p>
     </div>
     {{ end }}
+    {{ if .Site.Params.docs.viewCounter | default false -}}
+    <div id="view-counter">
+        <p class="mb-0 fw-lighter d-flex align-items-end">
+            總瀏覽數
+            <span id="view-counter-target" class="ps-1"></span>
+            <span class="material-icons size-20 align-text-bottom opacity-75">query_stats</span>
+        </p>
+    </div>
+    {{ end }}
 </div>

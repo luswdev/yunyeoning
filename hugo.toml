@@ -84,6 +84,7 @@ enableGitInfo = true
         masonryRow = true
         indexWithContent = true
         lastMod = true
+        viewCounter = true
 
     [params.localSearch]
         enabled = true
