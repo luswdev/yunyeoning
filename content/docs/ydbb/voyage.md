@@ -1,7 +1,7 @@
 ---
 layout: "song-view"
 title: "항해"
-subtitle: ["Voyage"]
+subtitle: ["航海", "Voyage"]
 icon: "genres"
 weight: 18
 date: 2023-06-25
@@ -12,7 +12,6 @@ arrangement: ["유다빈밴드"]
 youtube: "Gbb2A5m7d_4"
 description: "單曲"
 createAt: 2026-12-09T20:50:52+08:00
-draft: true
 ---
 
 수없이 연결된 실 속에서  
