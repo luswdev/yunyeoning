@@ -121,6 +121,11 @@ function activateSidebarMenu() {
 if (document.getElementById("close-sidebar")) {
     document.getElementById("close-sidebar").addEventListener("click", function () {
         document.getElementsByClassName("page-wrapper")[0].classList.toggle("toggled");
+
+        setTimeout(() => {
+            window.msnry?.reloadItems();
+            window.msnry?.layout();
+        }, 350);
     });
 }
 
@@ -275,12 +280,12 @@ async function waitForImages(container) {
 const grid = document.querySelector('.masonry-grid');
 
 waitForImages(grid).then(() => {
-    const msnry = new Masonry(grid, {
+    window.msnry = new Masonry(grid, {
         itemSelector: '.masonry-item',
         horizontalOrder: true,
         percentPosition: true
     });
-    
-    msnry?.reloadItems();
-    msnry?.layout();
+
+    window.msnry?.reloadItems();
+    window.msnry?.layout();
 })
