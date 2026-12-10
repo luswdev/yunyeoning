@@ -10,5 +10,4 @@ images: ["/docs/redoor/memory/memory.jpg"]
 entertainment: AT AREA
 publisher: 지니뮤직 (genie Music), 스톤뮤직엔터테인먼트 (Stone Music Entertainment)
 createAt: 2026-12-09T20:06:17+08:00
-draft: true
 ---
