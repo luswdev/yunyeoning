@@ -7,3 +7,7 @@ binding = "DB"
 database_name = "waline"
 database_id = "3fa31200-4f41-4dd6-9fff-95a78b04f57b"
 migrations_dir = "node_modules/@waline/worker/migrations"
+
+[vars]
+DISABLE_USERAGENT = "true"
+MARKDOWN_CONFIG = "{\"html\": true, \"typographer\": false, \"linkify\": false}"
