@@ -66,6 +66,12 @@
                         color: var(--text-default);
                         font-size: .75rem;
                     }
+
+                    @media (max-width: 580px) {
+                        &:not(:last-child) {
+                            border-width: 1px;
+                        }
+                    }
                 }
 
                 .wl-footer {
