@@ -15,4 +15,4 @@ createAt: 2025-02-25T09:45:24+08:00
 
 This site is **NOT** an official website, it is a fan-made website. All photos and others rights by their original owners, if has rights' or others question, please mail to below email.
 
-[info@lusw.dev](mailto:info@lusw.dev)
+[info@yunyeoning.co.kr](mailto:info@yunyeoning.co.kr)

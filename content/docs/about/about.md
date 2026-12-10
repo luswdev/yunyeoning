@@ -13,6 +13,7 @@ createAt: 2026-07-21T18:17:55+09:00
 
 若有其他問題，歡迎來信或於各大社群媒體上詢問！
 
-
-![BML2025](/images/cc/by-sa.svg)  
+![by-sa](/images/cc/by-sa.svg)  
 (本站採用 [CC-BY-SA](https://tw.creativecommons.net/home-page/))
+
+[info@yunyeoning.co.kr](mailto:info@yunyeoning.co.kr)
