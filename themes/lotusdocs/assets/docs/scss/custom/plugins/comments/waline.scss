@@ -10,26 +10,160 @@
     [data-waline] {
         display: flex;
         flex-direction: column;
-    }
 
-    .wl-rss:hover {
-        max-width: 16px;
-        transform: scale(150%);
-    }
+        .wl-comment {
+            order: 1;
+            margin-bottom: 0;
+            gap: 1rem;
 
-    .wl-comment {
-        order: 1;
-        margin-bottom: 0;
+            .wl-panel {
+                border: 1px solid var(--waline-border-color);
+                border-radius: .375em;
+                margin: 0;
 
-        .wl-panel {
-            border: 1px solid var(--waline-border-color);
-            border-radius: .375em;
-            margin: 0;
+                .wl-emoji-popup {
+                    border: 1px solid var(--waline-border-color);
+                }
+
+                .wl-preview {
+                    > hr, h4 {
+                        display: none;
+                    }
+
+                    .wl-content {
+                        margin-top: .5rem;
+                    }
+                }
+
+                .wl-editor {
+                    :has(.wl-preview:not([style*="display: none"])) & {
+                        display: none;
+                    }
+
+                    color: var(--text-default);
+                }
+
+                .wl-header-item {
+                    input {
+                        color: var(--text-default);
+                        font-size: .75rem;
+                    }
+                }
+
+                .wl-action{
+                    svg {
+                        display: none;
+                    }
+
+                    &::before {
+                        content: "";
+                        font-family: "Material Symbols Outlined";
+                        font-size: 24px;
+                        line-height: 1;
+                    }
+
+                    &[title="預覽"] {
+                        &::before {
+                            content: "\e8f4" !important;
+                        }
+
+                        &.active::before {
+                            content: "\e8f5" !important;
+                        }
+                    }
+
+                    &[title="上傳圖片"] {
+                        &::before {
+                            content: "\e3f4" !important;
+                        }
+                    }
+
+                    &[title="表情"] {
+                        &::before {
+                            content: "\e813" !important;
+                        }
+                    }
+
+                    &[title="Markdown Guide"] {
+                        &::before {
+                            content: "\f552" !important;
+                            font-variation-settings: 'FILL' 1;
+                        }
+                    }
+                }
+            }
         }
-    }
 
-    .wl-meta-foot {
-        display: none;
-        // order: 2;
+        .wl-meta-head {
+            .wl-count {
+                font-weight: normal;
+                font-size: .95em;
+            }
+
+            .wl-num {
+                &::after {
+                    content: "則";
+                }
+            }
+        }
+
+        .wl-card {
+            padding-bottom: 0;
+
+            .wl-meta {
+                display: none;
+            }
+
+            .wl-comment-actions {
+                > button {
+                    align-items: start;
+
+                    > svg {
+                        display: none;
+                    }
+
+                    &::before {
+                        content: "";
+                        font-family: "Material Symbols Outlined";
+                        font-size: 20px;
+                        line-height: 1;
+                        
+                    }
+                }
+
+                .wl-edit {
+                    &::before {
+                        content: "\f88d" !important;
+                    }
+                }
+
+                .wl-delete {
+                    &::before {
+                        content: "\e872" !important;
+                    }
+                }
+
+                .wl-like {
+                    &::before {
+                        content: "\e87d" !important;
+                    }
+
+                    &[title="取消喜歡"]::before {
+                        font-variation-settings: 'FILL' 1;
+                        color: var(--primary);
+                    }
+                }
+
+                .wl-reply {
+                    &::before {
+                        content: "\e15e" !important;
+                    }
+                }
+            }
+        }
+
+        .wl-meta-foot {
+            order: 2;
+        }
     }
 }
