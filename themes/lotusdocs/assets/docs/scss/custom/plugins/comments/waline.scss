@@ -119,6 +119,10 @@
         }
 
         .wl-meta-head {
+            :has(.wl-empty) & {
+                display: none;
+            }
+
             .wl-count {
                 font-weight: normal;
                 font-size: .95em;
