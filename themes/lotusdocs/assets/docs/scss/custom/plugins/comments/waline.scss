@@ -1,7 +1,8 @@
 #waline {
     --waline-active-color: var(--primary-400);
     --waline-theme-color: var(--primary);
-    --waline-bg-color-light: var(--dark-alt);
+    --waline-bg-color-light: var(--sidebar-icon-bg);
+    --waline-bg-color-hover: var(--dark-alt);
     --waline-bg-color: var(--body-bg);
     --waline-border-color: var(--gray-800);
 
@@ -107,56 +108,66 @@
             }
         }
 
-        .wl-card {
-            padding-bottom: 0;
+        .wl-cards {
+            margin-bottom: 0.25rem;
+            .wl-card-item {
+                padding: 0 0 .5rem 0;
 
-            .wl-meta {
-                display: none;
-            }
+                .wl-card {
+                    background-color: var(--waline-bg-color-hover);
+                    padding: .5rem .75rem 0;
+                    border-radius: .375rem;
+                    border-bottom: 0;
 
-            .wl-comment-actions {
-                > button {
-                    align-items: start;
-
-                    > svg {
+                    .wl-meta {
                         display: none;
                     }
 
-                    &::before {
-                        content: "";
-                        font-family: "Material Symbols Outlined";
-                        font-size: 20px;
-                        line-height: 1;
-                        
-                    }
-                }
+                    .wl-comment-actions {
+                        > button {
+                            align-items: start;
 
-                .wl-edit {
-                    &::before {
-                        content: "\f88d" !important;
-                    }
-                }
+                            > svg {
+                                display: none;
+                            }
 
-                .wl-delete {
-                    &::before {
-                        content: "\e872" !important;
-                    }
-                }
+                            &::before {
+                                content: "";
+                                font-family: "Material Symbols Outlined";
+                                font-size: 20px;
+                                line-height: 1;
+                                
+                            }
+                        }
 
-                .wl-like {
-                    &::before {
-                        content: "\e87d" !important;
-                    }
+                        .wl-edit {
+                            &::before {
+                                content: "\f88d" !important;
+                            }
+                        }
 
-                    &[title="取消喜歡"]::before {
-                        font-variation-settings: 'FILL' 1;
-                        color: var(--primary);
-                    }
-                }
+                        .wl-delete {
+                            &::before {
+                                content: "\e872" !important;
+                            }
+                        }
 
-                .wl-reply {
-                    &::before {
-                        content: "\e15e" !important;
+                        .wl-like {
+                            &::before {
+                                content: "\e87d" !important;
+                            }
+
+                            &[title="取消喜歡"]::before {
+                                font-variation-settings: 'FILL' 1;
+                                color: var(--primary);
+                            }
+                        }
+
+                        .wl-reply {
+                            &::before {
+                                content: "\e15e" !important;
+                            }
+                        }
                     }
                 }
             }
