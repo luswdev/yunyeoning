@@ -14,27 +14,33 @@
         flex-direction: column;
 
         .wl-comment {
-            order: 1;
             margin-bottom: 0;
             gap: 1rem;
 
             .wl-panel {
-                border: 1px solid var(--waline-border-color);
-                border-radius: .375em;
-                margin: 0;
+                border: 0;
+                margin: .25rem 0 0;
+                background: transparent;
 
                 .wl-emoji-popup {
                     border: 1px solid var(--waline-border-color);
                 }
 
                 .wl-preview {
+                    border: 1px solid var(--waline-border-color);
+                    border-radius: .375em;
+                    padding: 0.25rem 0.5rem;
+                    margin-bottom: .25rem;
+
                     > hr, h4 {
                         display: none;
                     }
+                }
 
-                    .wl-content {
-                        margin-top: .5rem;
-                    }
+                .wl-header {
+                    border: 1px solid var(--waline-border-color);
+                    border-bottom-style: dashed;
+                    border-radius: .375em .375em 0 0 ;
                 }
 
                 .wl-editor {
@@ -42,8 +48,17 @@
                         display: none;
                     }
 
+                    border: 1px solid var(--waline-border-color);
+                    border-radius: .375em;
+                    margin: 0;
                     color: var(--text-default);
                     padding: 0.25rem 0.5rem;
+                    width: 100%;
+
+                    :has(.wl-header) & {
+                        border-radius: 0 0 .375em .375em;
+                        border-top: 0;
+                    }
                 }
 
                 .wl-header-item {
@@ -53,44 +68,50 @@
                     }
                 }
 
-                .wl-action{
-                    svg {
-                        display: none;
-                    }
+                .wl-footer {
+                    margin: 0;
 
-                    &::before {
-                        content: "";
-                        font-family: "Material Symbols Outlined";
-                        font-size: 24px;
-                        line-height: 1;
-                    }
-
-                    &[title="預覽"] {
-                        &::before {
-                            content: "\e8f4" !important;
+                    .wl-action{
+                        svg {
+                            display: none;
                         }
 
-                        &.active::before {
-                            content: "\e8f5" !important;
-                        }
-                    }
-
-                    &[title="上傳圖片"] {
                         &::before {
-                            content: "\e3f4" !important;
+                            content: "";
+                            font-family: "Material Symbols Outlined";
+                            font-size: 24px;
+                            line-height: 1;
+                            font-weight: 200;
                         }
-                    }
 
-                    &[title="表情"] {
-                        &::before {
-                            content: "\e813" !important;
+                        &[title="預覽"] {
+                            &::before {
+                                content: "\e8f4" !important;
+                            }
+
+                            &.active::before {
+                                content: "\e8f5" !important;
+                            }
                         }
-                    }
 
-                    &[title="Markdown Guide"] {
-                        &::before {
-                            content: "\f552" !important;
-                            font-variation-settings: 'FILL' 1;
+                        &[title="上傳圖片"] {
+                            &::before {
+                                content: "\e3f4" !important;
+                            }
+                        }
+
+                        &[title="表情"] {
+                            &::before {
+                                content: "\e813" !important;
+                            }
+                        }
+
+                        &[title="Markdown Guide"] {
+                            &::before {
+                                content: "\f552" !important;
+                                font-variation-settings: 'FILL' 1;
+                                font-weight: 900;
+                            }
                         }
                     }
                 }
@@ -170,6 +191,11 @@
                                 content: "\e15e" !important;
                             }
                         }
+                    }
+
+                    .wl-reply-wrapper,
+                    .wl-edit-wrapper {
+                        padding-bottom: .375rem;
                     }
                 }
             }
