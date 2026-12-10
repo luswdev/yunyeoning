@@ -5,10 +5,12 @@ subtitle: ["Hope It Rains Today"]
 icon: "genres"
 weight: 2
 date: 2024-11-10
-images: ["/docs/far-east-asian-tigers/a-tigers-dream/a-tigers-dream.jpg"]
+firstRelease: 2020-07-20
+images: ["/docs/far-east-asian-tigers/a-tigers-dream/even-if-it-rains-today-its-okay-but.webp"]
 composition: ["명지수"]
 lyric: ["명지수"]
 arrangement: ["극동아시아타이거즈"]
+description: "重製曲"
 youtube: "W2moOcV1Dx0"
 createAt: 2026-08-05T15:54:45+09:00
 ---
