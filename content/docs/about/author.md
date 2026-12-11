@@ -18,7 +18,9 @@ createAt: 2026-12-08T17:28:43+08:00
 # 以前曾經追過...
 ![](/images/artists/girls-generation.png)
 ![](/images/artists/gfriend.png)
+![](/images/artists/akmu.svg)
 [![](https://yunyeoning.co.kr/docs/yoon-jung-shin/yoon-jung-shin.svg)](/docs/yoon-jung-shin/)
+[![](https://yunyeoning.co.kr/docs/younha/y-holics.png?v=1)](/docs/younha/)
 
 # 現在主要追...
 [![](https://yunyeoning.co.kr/docs/kwon-jinah/kwon-jinah.png)](/docs/kwon-jinah/)
@@ -27,13 +29,12 @@ createAt: 2026-12-08T17:28:43+08:00
 
 ### 還有一些在關注的...
 [![](https://yunyeoning.co.kr/docs/kachisan/kachisan.png)](/docs/kachisan/)
-[![](https://yunyeoning.co.kr/docs/younha/y-holics.png)](/docs/younha/)
 [![](https://yunyeoning.co.kr/docs/lee-seung-yoon/lee-seung-yoon.png)](/docs/lee-seung-yoon/)
+[![](https://yunyeoning.co.kr/docs/far-east-asian-tigers/far-east-asian-tigers.webp)](/docs/far-east-asian-tigers/)
 [![](https://yunyeoning.co.kr/docs/hebi/hebi.png)](/docs/hebi/)
 [![](https://yunyeoning.co.kr/docs/redoor/redoor.svg?v=1)](/docs/redoor/)
 [![](https://yunyeoning.co.kr/docs/ydbb/ydbb.svg)](/docs/ydbb/)
 [![](https://yunyeoning.co.kr/docs/touched/touched.webp)](/docs/touched/)
-[![](https://yunyeoning.co.kr/docs/far-east-asian-tigers/far-east-asian-tigers.webp)](/docs/far-east-asian-tigers/)
 [![](https://yunyeoning.co.kr/docs/latency/latency-v2.svg?v=1)](/docs/latency/)
 [![](https://yunyeoning.co.kr/docs/aiweo/aiweo-white.svg?v=1)](/docs/aiweo/)
 
