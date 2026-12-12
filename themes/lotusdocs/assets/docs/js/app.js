@@ -121,11 +121,6 @@ function activateSidebarMenu() {
 if (document.getElementById("close-sidebar")) {
     document.getElementById("close-sidebar").addEventListener("click", function () {
         document.getElementsByClassName("page-wrapper")[0].classList.toggle("toggled");
-
-        setTimeout(() => {
-            window.msnry?.reloadItems();
-            window.msnry?.layout();
-        }, 350);
     });
 }
 
@@ -289,3 +284,10 @@ waitForImages(grid).then(() => {
     window.msnry?.reloadItems();
     window.msnry?.layout();
 })
+
+const resizeObserver = new ResizeObserver(() => {
+    window.msnry?.reloadItems();
+    window.msnry?.layout();
+});
+
+resizeObserver.observe(grid);
