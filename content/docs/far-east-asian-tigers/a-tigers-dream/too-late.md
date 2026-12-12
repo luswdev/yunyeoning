@@ -14,7 +14,6 @@ original: []
 youtube: "MZI4L6UCvQw"
 description: "重製曲"
 createAt: 2026-12-10T22:50:28+08:00
-draft: true
 ---
 
 되고 싶었던 꿈은 이룰 수 없다는 걸  
