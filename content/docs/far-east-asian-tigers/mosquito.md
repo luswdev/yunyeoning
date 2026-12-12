@@ -14,7 +14,6 @@ original: []
 youtube: "oew_noXwAwU"
 description: "單曲"
 createAt: 2026-12-10T23:15:54+08:00
-draft: true
 ---
 
 하루 종일 휴대폰만 바라봐도  
