@@ -1,10 +1,10 @@
 ---
 layout: "artist-view"
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
-subtitle:
+subtitle: []
 description:
 keywords: []
-icon: artist
+icon: "artist"
 weight:
 date:
 debutKR:
@@ -17,4 +17,5 @@ images: []
 links: []
 milestones:
 createAt: {{ .Date }}
+draft: true
 ---

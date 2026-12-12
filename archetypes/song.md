@@ -2,6 +2,7 @@
 layout: "song-view"
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
 subtitle: []
+description:
 icon: "genres"
 weight:
 date:
@@ -12,6 +13,6 @@ lyric: []
 arrangement: []
 original: []
 youtube:
-description:
 createAt: {{ .Date }}
+draft: true
 ---
