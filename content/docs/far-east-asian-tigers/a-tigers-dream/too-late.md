@@ -7,7 +7,7 @@ weight: 9
 date: 2024-11-10
 firstRelease: 2020-07-20
 images: ["/docs/far-east-asian-tigers/a-tigers-dream/even-if-it-rains-today-its-okay-but.webp"]
-ccomposition: ["명지수"]
+composition: ["명지수"]
 lyric: ["명지수"]
 arrangement: ["극동아시아타이거즈"]
 original: []
