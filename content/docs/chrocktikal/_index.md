@@ -3,7 +3,7 @@ layout: "artist-view"
 title: "ChRocktikal"
 subtitle: ["CRTK", "크록티칼"]
 description:
-keywords: []
+keywords: ["이시연", "SIYEON", "이원석", "이준영", "JUNYOUNG", "제관우", "드림캐쳐", "Dreamcatcher", "아이즈", "IZ"]
 icon: "artist"
 weight: 35
 date: 2026-01-15
