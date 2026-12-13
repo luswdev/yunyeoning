@@ -23,7 +23,7 @@ createAt: 2026-12-13T15:38:16+08:00
 {{% membercol 
     name="강현웅" global="Kang Hyun Woong"
     nation="kr" birth="1994-08-20" pic="/docs/band-nah/kang-hyun-woong.png" 
-    rotation="主唱"
+    rotation="鼓手"
     links="ig|nocoffeenogain,xcom|h_wo0ng"
 %}}
 {{% membercol 
