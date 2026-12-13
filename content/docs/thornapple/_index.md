@@ -3,7 +3,7 @@ layout: "artist-view"
 title: "쏜애플"
 subtitle: ["THORNAPPLE"]
 description:
-keywords: ["윤성현", "尹盛鉉", "Yoon Sunghyun", "홍동균", "洪東均", "Hong Dongkyun", "방요셉", "Bang Joseph"]
+keywords: ["윤성현", "尹盛鉉", "Yoon Sunghyun", "홍동균", "洪東均", "Hong Dongkyun", "방요셉", "Bang Joseph", "쏜팡이"]
 icon: "artist"
 weight: 34
 date: 2010-07-17

@@ -4,7 +4,7 @@ title: "정우"
 subtitle: ["JUNGWOO"]
 keywords: ["박정우"]
 description:
-icon: artist
+icon: "artist"
 weight: 14
 date: 2019-09-05
 images:

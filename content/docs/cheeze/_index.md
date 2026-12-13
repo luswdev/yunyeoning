@@ -4,10 +4,10 @@ title: "치즈"
 subtitle: ["CHEEZE"]
 keywords: ["달총", "DALCHONG"]
 description:
-icon: artist
+icon: "artist"
 weight: 52
 date: 2011-12-16
-entertainment: MoodMingle
+entertainment: "MoodMingle"
 images: ["/docs/cheeze/cheeze.svg"]
 links: ["fb|cheezeofficial", "ig|cheeze__official", "yt|@CHEEZE_OFFICIAL"]
 createAt: 2025-07-26T22:02:03+08:00

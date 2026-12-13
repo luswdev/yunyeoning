@@ -4,11 +4,11 @@ title: "리도어"
 subtitle: ["Redoor"]
 keywords: ["이등대", "Lee Deungdae", "최승현", "Choi Seunghyun", "박세웅", "Park Sewoong", "주상욱", "Joo Sangwook"]
 description:
-icon: artist
+icon: "artist"
 weight: 5
 date: 2021-01-09
 organize: 2020-01-06
-entertainment: AT AREA
+entertainment: "AT AREA"
 images: ["/docs/redoor/redoor.svg"]
 links: ["ig|band_redoor", "yt|@bandredoor1330"]
 createAt: 2026-10-29T15:06:31+09:00

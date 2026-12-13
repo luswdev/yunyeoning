@@ -4,7 +4,7 @@ title: "까치산"
 subtitle: ["喜鵲山", "KACHISAN"]
 keywords: ["김진호", "Kim Jinho", "한태인", "Han Tain", "최선용", "Choi Seonyong"]
 description:
-icon: artist
+icon: "artist"
 weight: 7
 date: 2023-02-22
 images: ["/docs/kachisan/kachisan.png"]

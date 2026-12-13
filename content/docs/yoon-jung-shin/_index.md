@@ -4,10 +4,10 @@ title: "윤종신"
 subtitle: ["尹鍾信", "Yoon Jung Shin"]
 keywords: ["월간윤종신", "Monthly Project", "月刊尹鍾信"]
 description:
-icon: artist
+icon: "artist"
 weight: 71
 date: 1990-07-05
-entertainment: 미스틱스토리 (MYSTIC STORY)
+entertainment: "미스틱스토리 (MYSTIC STORY)"
 images: ["/docs/yoon-jung-shin/yoon-jung-shin.svg"]
 links: ["home|http://www.yoonjongshin.com/", "yt|@monthlymelody", "fb|pablo.yoon", "ig|yoonjongshin", "xcom|melodymonthly"]
 createAt: 2026-07-26T23:37:12+09:00

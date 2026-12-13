@@ -2,13 +2,13 @@
 layout: "artist-view"
 title: "신인류"
 subtitle: ["新人類", "Shin In Ryu"]
-keywords: ["신온유", "申温柔", "Shin Onyu", "하형언", "Ha Hyeongeon", "문정환", "Mun Jeonghwan"]
+keywords: ["신온유", "申温柔", "Shin Onyu", "하형언", "Ha Hyeongeon", "문정환", "Mun Jeonghwan", "파랑새"]
 description:
-icon: artist
+icon: "artist"
 weight: 31
 date: 2018-09-26
-entertainment: RAFTERS
-fandom: 파랑새
+entertainment: "RAFTERS"
+fandom: "파랑새"
 images: ["/docs/shin-in-ryu/shin-in-ryu.webp"]
 links: ["home|https://shininryu-sandcastle.stibee.com/", "ig|shin_in_ryu", "yt|@shin_in_ryu", "xcom|hi_shininryu"]
 createAt: 2026-12-03T21:42:34+08:00

@@ -2,11 +2,11 @@
 layout: "artist-view"
 title: "극동아시아타이거즈"
 subtitle: ["Far East Asian Tigers"]
-description: ["명지수", "Myoung Jisu", "공격", "Attack", "공동민", "연광모", "Yeon Gwangmo", "Luke Kang", "강용혁"]
-icon: artist
+description: ["명지수", "Myoung Jisu", "공격", "Attack", "공동민", "연광모", "Yeon Gwangmo", "Luke Kang", "강용혁", "극단이"]
+icon: "artist"
 weight: 4
 date: 2019-01-24
-fandom: 극단이
+fandom: "극단이"
 images: ["/docs/far-east-asian-tigers/far-east-asian-tigers.webp"]
 links: ["ig|far_east_asian_tigers", "yt|@Far_East_Asian_Tigers", "xcom|f_e_asia_tigers", "nb|fareastasiantigers", "/docs/far-east-asian-tigers/timetree.png|https://timetreeapp.com/public_calendars/far_east_asian_tigers"]
 createAt: 2026-07-09T15:57:54+09:00

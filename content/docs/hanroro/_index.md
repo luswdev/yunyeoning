@@ -4,11 +4,11 @@ title: "한로로"
 subtitle: ["HANRORO"]
 keywords: ["한지수", "로켓단", "火箭隊"]
 description:
-icon: artist
+icon: "artist"
 weight: 3
 date: 2022-03-14
-entertainment: authentic
-fandom: 로켓단 (火箭隊)
+entertainment: "authentic"
+fandom: "로켓단 (火箭隊)"
 images: ["/docs/hanroro/hanroro.svg"]
 links: [ "home|https://label-authentic.com/19", "ig|hanr0r0", "ig|fromhanroro|官方", "yt|@hanroro6055", "mnp|hanroro", "nb|hanr0r0"]
 createAt: 2025-07-11T09:40:01+08:00

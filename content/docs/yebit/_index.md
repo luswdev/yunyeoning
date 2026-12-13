@@ -3,10 +3,10 @@ layout: "artist-view"
 title: "예빛"
 subtitle: ["Yebit"]
 description:
-icon: artist
+icon: "artist"
 weight: 51
 date: 2020-05-04
-entertainment: 매직스트로베리사운드 (MAGIC STRAWBERRY SOUND)
+entertainment: "매직스트로베리사운드 (MAGIC STRAWBERRY SOUND)"
 images: ["/docs/yebit/yebit.svg"]
 links: ["yt|@yebit_", "ig|yebit_", "sc|yebit"]
 createAt: 2026-06-29T18:05:04+09:00

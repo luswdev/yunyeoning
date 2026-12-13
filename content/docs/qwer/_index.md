@@ -4,13 +4,13 @@ title: "QWER"
 subtitle:
 description:
 keywords: ["큐더블유이알", "큐떱", "Chodan", "초단", "홍지혜", "洪智惠", "마젠타", "Magenta", "이아희", "李雅熙", "히나", "Hina", "장나영", "張娜榮", "시연", "Siyeon", "이시연", "李始燕", "金雞蛋", "김계란", "바위게", "BAWIGE", "河蟹"]
-icon: artist
+icon: "artist"
 weight: 2
 debutKR: 2023-10-18
 debutJP: 2026-07-08
 organize: 2023-07-02
-entertainment: 쓰리와이코프레이션 (3Y CORPORATION)
-fandom: 바위게 (BAWIGE)
+entertainment: "쓰리와이코프레이션 (3Y CORPORATION)"
+fandom: "바위게 (BAWIGE)"
 fandomTheme: "#2fa1c2"
 images: ["/docs/qwer/qwer.svg"]
 links: [

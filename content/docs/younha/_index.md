@@ -2,15 +2,14 @@
 layout: "artist-view"
 title: "윤하"
 subtitle: ["潤荷", "Younha"]
-keywords: ["고윤하", "高潤荷"]
+keywords: ["고윤하", "高潤荷", "Y.HOLICS", "홀릭스"]
 description:
-icon: artist
+icon: "artist"
 weight: 15
 debutKR: 2006-12-17
 debutJP: 2004-09-01
-entertainment: 無
-exentertainment: C9 엔터테인먼트 (C9 Entertainment)
-fandom: Y.HOLICS (홀릭스)
+exentertainment: "C9 엔터테인먼트 (C9 Entertainment)"
+fandom: "Y.HOLICS (홀릭스)"
 fandomTheme: "#afe1ff"
 images: ["/docs/younha/y-holics.png?v=2"]
 links: ["ig|younha_holic", "xcom|younhaholic","yt|@younha.official", "",

@@ -4,11 +4,11 @@ title: "터치드"
 subtitle: ["Touched"]
 keywords: ["윤민", "YUNMIN", "조윤민", "趙玧旻", "김승빈", "Kim Seungbin", "존비킴", "John B. Kim", "김병무", "Kim Byungmoo", "채도현", "蔡道賢"]
 description:
-icon: artist
+icon: "artist"
 weight: 13
 date: 2021-01-21
 organize: 2020-05-03
-entertainment: 엠피엠지뮤직 (MPMG Music)
+entertainment: "엠피엠지뮤직 (MPMG Music)"
 images: ["/docs/touched/touched.webp"]
 links: ["home|https://mpmgmusic.com/touched", "yt|@touched_official", "ig|touched_official", "xcom|band_touched", "tk|@touched_official", "bs|touched"]
 createAt: 2026-07-10T16:05:45+09:00

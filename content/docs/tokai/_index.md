@@ -3,7 +3,7 @@ layout: "artist-view"
 title: "Tokai"
 subtitle: ["토카이"]
 description:
-keywords: []
+keywords: ["곽태풍", "곽현진", "郭炫進", "GWAK", "진수용", "WaterDragon", "김두하", "DUHA", "Sekai (세카이)"]
 icon: "artist"
 weight: 33
 date: 2025-01-25
@@ -22,7 +22,7 @@ draft: true
 
 {{< membertable theme="#8b5130" titlePic="/docs/tokai/tokai.png" >}}
 {{% membercol 
-    name="곽태풍" real="곽현진 (郭炫進)" global="GWAK"
+    name="곽태풍" real="곽현진 郭炫進" global="GWAK"
     nation="kr" birth="2002-05-14" pic="/docs/tokai/gwak.png" 
     rotation="主唱"
     links="ig|nocoffeenogain,xcom|h_wo0ng"

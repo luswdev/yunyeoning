@@ -4,10 +4,10 @@ title: "LATENCY"
 subtitle: 
 keywords: ["희연", "HEEYEON", "수빈", "SOOBIN", "서린", "SEORYHN", "유진", "YUJIN"]
 description:
-icon: artist
+icon: "artist"
 weight: 17
 date: 2026-01-08
-entertainment: 오디너리 레코즈 (Oddinary Records)
+entertainment: "오디너리 레코즈 (Oddinary Records)"
 images: ["/docs/latency/latency-v2.svg"]
 links: ["yt|@LATENCY_official", "ig|latency_official", "xcom|LATENCYOFFICIAL", "tk|@latency_official", "bz|latency"]
 createAt: 2026-07-28T14:58:16+09:00

@@ -3,7 +3,7 @@ layout: "artist-view"
 title: "나상현씨밴드"
 subtitle: ["Band Nah"]
 description:
-keywords: ["강현웅", "Kang Hyun Woong", "나상현", "羅相炫", "Nah Sang Hyun", "백승렬", "白承烈", "Paik Seung Ryeol"]
+keywords: ["강현웅", "Kang Hyun Woong", "나상현", "羅相炫", "Nah Sang Hyun", "백승렬", "白承烈", "Paik Seung Ryeol", "나씨팬"]
 icon: "artist"
 weight: 32
 date: 2024-07-07
@@ -11,7 +11,7 @@ debutKR:
 debutJP:
 organize:
 entertainment: "재뉴어리 (January)"
-fandom: "나씨팬(fan)"
+fandom: "나씨팬 (fan)"
 fandomTheme:
 images: ["/docs/band-nah/band-nah.webp"]
 links: ["ig|band_nah", "ig|band_nah_unofficial", "yt|@bandnah", "fb|bandnahh", "tk|@band_nah_official"]

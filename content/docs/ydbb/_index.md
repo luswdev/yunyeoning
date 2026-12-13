@@ -4,10 +4,10 @@ title: "유다빈밴드"
 subtitle: ["YdBB"]
 keywords: ["조영윤", "CHO YOUNG YUN", "유다빈", "柳茶彬", "YU DABIN", "이상운", "LEE SANG WOON", "이준형", "李俊炯", "LEE JUN HYUNG", "유명종", "YOU MYEONG JONG"]
 description:
-icon: artist
+icon: "artist"
 weight: 12
 date: 2021-03-09
-entertainment: 엠피엠지뮤직 (MPMG Music)
+entertainment: "엠피엠지뮤직 (MPMG Music)"
 images: ["/docs/ydbb/ydbb-circle.svg"]
 links: ["home|https://mpmgmusic.com/yudabinband", "yt|@ydbband", "xcom|yudabinband", "ig|ydbband", "tk|@yudabinband", "sc|band_ydb", "bs|ydbb"]
 createAt: 2026-06-29T17:54:56+09:00

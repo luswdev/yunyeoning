@@ -4,10 +4,10 @@ title: "아이우에오"
 subtitle: ["A I W E O"]
 keywords: ["드림", "DREAM", "다영", "DAYEONG", "현수", "HYUNSU", "서유", "SEOYU"]
 description:
-icon: artist
+icon: "artist"
 weight: 18
 date: 2026-10-01
-entertainment: authentic
+entertainment: "authentic"
 images: ["/docs/aiweo/aiweo-white.svg"]
 links: ["yt|@aiweo_official", "ig|a.i.w.e.o", "nb|authenticgirlband", "mnp|aiweo"]
 createAt: 2026-10-22T14:07:54+09:00

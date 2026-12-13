@@ -1,12 +1,12 @@
 ---
 layout: "artist-view"
 title: "정아로"
-subtitle: ["ARO"]
+subtitle: ["ARO", "아로마"]
 description:
-icon: artist
+icon: "artist"
 weight: 53
 date: 2018-07-11
-fandom: 아로마
+fandom: "아로마"
 fandomTheme: "#B0DAB9, #FFAFBD"
 images: ["/docs/aro/aro.webp"]
 links: ["yt|@jeongaro", "yt|@arolive8375|live", "ig|jeongaro_o", "thr|@jeongaro_o", "xcom|jeongaro_o", "fb|AroCarve", "sc|aro_o", "tk|@jeongaro", "nb|jeongaromusic", "nc|jeongaro"]
