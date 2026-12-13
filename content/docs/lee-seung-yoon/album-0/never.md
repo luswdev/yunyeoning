@@ -6,7 +6,7 @@ icon: "genres"
 weight: 24
 date: 2026-06-26
 firstRelease: 2016-06-16
-images: ["/docs/lee-seung-yoon/album-0/album-0.jpg"]
+images: ["/docs/lee-seung-yoon/album-0/what-do-i-steal.webp"]
 composition: ["이승윤"]
 lyric: ["이승윤"]
 arrangement: ["이승윤", "조희원", "지용희", "이정원"]
