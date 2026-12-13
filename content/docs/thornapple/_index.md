@@ -3,7 +3,7 @@ layout: "artist-view"
 title: "쏜애플"
 subtitle: ["THORNAPPLE"]
 description:
-keywords: []
+keywords: ["윤성현", "尹盛鉉", "Yoon Sunghyun", "홍동균", "洪東均", "Hong Dongkyun", "방요셉", "Bang Joseph"]
 icon: "artist"
 weight: 34
 date: 2010-07-17
@@ -28,13 +28,13 @@ draft: true
     links="xcom|lionontheshore"
 %}}
 {{% membercol 
-    name="윤성현" global="尹盛鉉 Yoon Sunghyun"
+    name="홍동균" global="洪東均 Hong Dongkyun"
     nation="kr" birth="1988-04-10" pic="/docs/thornapple/hong-dongkyun.png" 
     rotation="吉他"
     links="yt|@dktheflake,tw|dktheflake,ig|dk_the_flake"
 %}}
 {{% membercol 
-    name="윤성현" global="尹盛鉉 Yoon Sunghyun"
+    name="방요셉" global="Bang Joseph"
     nation="kr" birth="1990-11-10" pic="/docs/thornapple/bang-joseph.png" 
     rotation="鼓手"
     links="ig|bbang_yo_90"
