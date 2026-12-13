@@ -14,6 +14,13 @@
 
     .card-title {
         color: var(--doc-nav-title-link-color);
+        max-width: 100%;
+
+        span {
+            overflow:hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
     }
 
     .card-text {

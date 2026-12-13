@@ -1,15 +1,38 @@
-<!--
-    <hr class="doc-hr">
-    <div id="doc-nav" class="d-print-none">
-{{ if or .Prev .Next -}}
-	{{ $pages := where .Site.RegularPages "Section" .Section -}}
-    <div class="row flex-xl-nowrap {{ if .Next }}{{ else }}flex-row-reverse{{ end }}">
-	{{ with $pages.Next . -}}
-        <div class="col-sm-6 pt-2 doc-next">
+{{- $sibiling := .Parent.Pages -}}
+{{- $curIdx := 0 -}}
+{{- $curPage := . -}}
+{{- range $i, $page := $sibiling -}}
+    {{- if eq $page $curPage -}}
+        {{- $curIdx = $i -}}
+        {{- break -}}
+    {{- end -}}
+{{- end -}}
+{{ $prev := false }}
+{{- if and (not (eq $curIdx 0)) (gt (len $sibiling) 1 ) -}}
+    {{- $prev = index $sibiling (sub $curIdx 1) -}}
+{{- end -}}
+{{ $next := false }}
+{{- if and (not (eq $curIdx (sub (len $sibiling) 1))) (gt (len $sibiling) 1 ) -}}
+    {{- $next = index $sibiling (add $curIdx 1) -}}
+{{- end -}}
+{{- if or $next $prev -}}
+<hr class="doc-hr">
+<div id="doc-nav" class="d-print-none">
+    <div class="row flex-xl-nowrap {{ if $prev }}{{ else }}flex-row-reverse{{ end }}">
+	{{ with $prev -}}
+        <div class="col-sm-6 pt-2 doc-prev">
 		<a href="{{ .RelPermalink }}">
 			<div class="card h-100 my-1">
-				<div class="card-body py-2">
-                    <p class="card-title fs-5 fw-semibold lh-base mb-0"><i class="material-icons align-middle">navigate_before</i> {{ .Title }}</p>
+				<div class="card-body d-flex justify-content-start align-items-center p-2">
+                    <p class="card-title fs-5 fw-semibold lh-base mb-0 d-flex align-items-center">
+                        <i class="material-icons align-middle">navigate_before</i>
+                        <span class="ps-1">
+                        {{ .Title }}
+                        {{- with .Params.subtitle -}}
+                            {{- printf " (%s)" (delimit . " | ") -}}
+                        {{- end -}}
+                        </span>
+                    </p>
 					{{ if eq .Site.Params.docs.navDesc true -}}
                     	<p class="card-text ms-2">{{ .Description | truncate (.Site.Params.docs.navDescTrunc | default 40) }}</p>
 					{{ end }}
@@ -18,12 +41,20 @@
 		</a>
         </div>
 	{{ end -}}
-	{{ with $pages.Prev . -}}
-        <div class="col-sm-6 pt-2 doc-prev">
+	{{ with $next -}}
+        <div class="col-sm-6 pt-2 doc-next">
 		<a class="ms-auto" href="{{ .RelPermalink }}">
 			<div class="card h-100 my-1 text-end">
-				<div class="card-body py-2">
-                    <p class="card-title fs-5 fw-semibold lh-base mb-0">{{ .Title }} <i class="material-icons align-middle">navigate_next</i></p>
+				<div class="card-body d-flex justify-content-end align-items-center p-2">
+                    <p class="card-title fs-5 fw-semibold lh-base mb-0 d-flex align-items-center">
+                        <span class="pe-1">
+                        {{ .Title }}
+                        {{- with .Params.subtitle -}}
+                            {{- printf " (%s)" (delimit . " | ") -}}
+                        {{- end -}}
+                        </span>
+                        <i class="material-icons align-middle">navigate_next</i>
+                    </p>
 					{{ if eq .Site.Params.docs.navDesc true -}}
                     	<p class="card-text me-2">{{ .Description | truncate (.Site.Params.docs.navDescTrunc | default 40) }}</p>
 					{{ end }}
@@ -33,6 +64,5 @@
         </div>
 	{{ end -}}
     </div>
-{{ end -}}
 </div>
--->
+{{- end -}}

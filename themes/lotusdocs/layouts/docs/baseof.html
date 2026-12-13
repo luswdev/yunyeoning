@@ -115,9 +115,11 @@
                                             {{ if and .IsPage (ne .Params.comments false) }}
                                                 {{- partial (printf "%s/%s" ($.Scratch.Get "pathName") "waline.html") . -}}
                                             {{ end }}
+                                            {{- if and (eq .Layout "song-view") (eq .Parent.Layout "album-view") -}}
                                             <div>
                                                 {{- partial (printf "%s/%s" ($.Scratch.Get "pathName") "doc-nav.html") . -}}
                                             </div>
+                                            {{ end }}
                                         </div>
                                     </div>
                                 </div>
