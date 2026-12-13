@@ -23,6 +23,7 @@
         </p>
     </div>
     {{ end }}
+    {{- if not hugo.IsServer }}
     {{ if .Site.Params.docs.viewCounter | default false -}}
     <div id="view-counter">
         <p class="mb-0 fw-lighter d-flex align-items-end gap-1">
@@ -31,5 +32,6 @@
             <!-- <span class="material-icons size-20 align-text-bottom opacity-75">query_stats</span> -->
         </p>
     </div>
+    {{ end }}
     {{ end }}
 </div>

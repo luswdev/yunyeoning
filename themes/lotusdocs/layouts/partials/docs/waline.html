@@ -35,8 +35,10 @@
     // ]
   });
 
+  {{- if not hugo.IsServer }}
   pageviewCount({
     selector: '#view-counter-target',
     serverURL: {{ .Site.Params.comments.waline }},
   })
+  {{- end }}
 </script>
