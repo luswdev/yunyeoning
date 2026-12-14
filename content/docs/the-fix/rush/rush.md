@@ -14,7 +14,6 @@ arrangement: ["황현조", "Leenzy", "J.Wane"]
 original: []
 youtube: "nYy0OflQscA"
 createAt: 2026-12-13T23:12:51+08:00
-draft: true
 ---
 
 두 눈을 가려도  
