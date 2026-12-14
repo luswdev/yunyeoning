@@ -17,7 +17,6 @@ images: ["/docs/chrocktikal/crtk.svg"]
 links: ["xcom|CRTK_official", "ig|chrocktikal_official", "yt|@ChRocktikal_official"]
 milestones:
 createAt: 2026-12-13T22:17:37+08:00
-draft: true
 ---
 
 {{< membertable theme="#253b50" titlePic="/docs/chrocktikal/crtk.svg" >}}

@@ -10,5 +10,4 @@ images: ["/docs/chrocktikal/bloom-n-gloom/bloom-n-gloom.jpg"]
 entertainment:
 publisher:
 createAt: 2026-12-13T22:29:49+08:00
-draft: true
 ---
