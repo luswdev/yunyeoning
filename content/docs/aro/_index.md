@@ -1,7 +1,7 @@
 ---
 layout: "artist-view"
 title: "정아로"
-subtitle: ["ARO", "아로마"]
+subtitle: ["ARO"]
 description:
 icon: "artist"
 weight: 53
