@@ -1,6 +1,6 @@
 ---
 layout: "album-view"
-title: "Bloom N Gloom"
+title: "Bloom & Gloom"
 subtitle: []
 description: "迷你 1 輯"
 icon: "library_music"
