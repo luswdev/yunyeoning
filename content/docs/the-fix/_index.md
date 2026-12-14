@@ -3,7 +3,7 @@ layout: "artist-view"
 title: "THE FIX"
 subtitle: ["더 픽스"]
 description:
-keywords: []
+keywords: ["린지", "Leenzy", "이윤지", "Lee Yoonji", "ZO", "황현조", "黃炫朝", "Hwang Hyeonjo", "정나영", "丁那榮", "Jung Nayoung", "FIXY", "픽시"]
 icon: "artist"
 weight: 36
 date: 2022-11-06
@@ -17,7 +17,6 @@ images: ["/docs/the-fix/the-fix.svg"]
 links: ["ig|bandthefix", "yt|@BANDTHEFIX", "xcom|bandthefix"]
 milestones:
 createAt: 2026-12-13T22:49:10+08:00
-draft: true
 ---
 
 {{< membertable theme="#000" titlePic="/docs/the-fix/the-fix.svg" >}}
