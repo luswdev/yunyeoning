@@ -17,7 +17,6 @@ images: ["/docs/thornapple/thornapple.webp"]
 links: ["xcom|thornapple_", "ig|thornapple_official", "fb|Thornapple1224", "yt|@thornappleofficial"]
 milestones:
 createAt: 2026-12-13T19:44:31+08:00
-draft: true
 ---
 
 {{< membertable theme="#000" titlePic="/docs/thornapple/thornapple-wide.webp" >}}
