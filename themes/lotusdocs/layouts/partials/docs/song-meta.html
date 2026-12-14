@@ -1,83 +1,35 @@
-{{- $classMap := dict
-    "홍지혜"   "q_part"
-    "이아희"   "w_part"
-    "장나영"    "e_part"
-    "이시연"   "r_part"
-    "권진아"   "kwonjinah-written"
-    "이승윤"   "leeseungyoon-written"
-    "이등대"   "redoor-written"
-    "리도어"   "redoor-written"
-    "한로로"   "hanroro-written"
-    "한태인"   "kachisan-written"
-    "김진호"   "kachisan-written"
-    "최선용"   "kachisan-written"
-    "Hebi"   "hebi-written"
-    "조영윤"   "ydbb-written"
-    "유다빈"   "ydbb-written"
-    "이상운"   "ydbb-written"
-    "이준형"   "ydbb-written"
-    "유명종"   "ydbb-written"
-    "유다빈밴드"   "ydbb-written"
-    "윤민"   "touched-written"
-    "채도현"   "touched-written"
-    "김승빈"   "touched-written"
-    "존비킴"   "touched-written"
-    "터치드"   "touched-written"
-    "정우"   "jungwoo-written"
-    "예빛"   "yebit-written"
-    "정아로"   "aro-written"
-    "명지수"   "fet-written"
-    "공동민"   "fet-written"
-    "강용혁"   "fet-written"
-    "연광모"   "fet-written"
-    "극동아시아타이거즈"   "fet-written"
-    "현수"   "aiweo-written"
-    "신온유"   "shininryu-written"
-    "문정환"   "shininryu-written"
-    "하형언"   "shininryu-written"
--}}
-
-{{- $lyrics := .Params.lyric | default (slice "-") -}}
-{{- $compositions := .Params.composition | default (slice "-") -}}
-{{- $arrangements := .Params.arrangement | default (slice "-") -}}
-{{- $original := .Params.original -}}
-{{- $vocal := .Params.vocal -}}
-{{- $featuring := .Params.featuring -}}
-{{- $published_time := .Date -}}
-{{- $first_published_time := .Params.firstRelease }}
-
 <div class="song-meta">
     <table class="table table-borderless">
         <tbody>
-        {{ if $featuring }}
+        {{ with .Params.featuring -}}
         <tr>
             <th scope="row" class="text-nowrap">合作演出</th>
             <td>
-                {{- range $i, $name := $featuring -}}
-                {{- if gt $i 0 }}, {{ end -}}
-                    <span class="{{ index $classMap $name }}">{{ $name }}</span>
+                {{- range $i, $name := . -}}
+                    {{- if gt $i 0 }}, {{ end -}}
+                    <span>{{ $name }}</span>
                 {{- end}}
             </td>
         </tr>
         {{ end -}}
-        {{ if $original }}
+        {{ with .Params.original -}}
         <tr>
             <th scope="row" class="text-nowrap">原唱</th>
             <td>
-                {{- range $i, $name := $original -}}
-                {{- if gt $i 0 }}, {{ end -}}
-                    <span class="{{ index $classMap $name }}">{{ $name }}</span>
+                {{- range $i, $name := . -}}
+                    {{- if gt $i 0 }}, {{ end -}}
+                    <span>{{ $name }}</span>
                 {{- end}}
             </td>
         </tr>
         {{ end -}}
-        {{ if $vocal }}
+        {{ with .Params.vocal -}}
         <tr>
             <th scope="row" class="text-nowrap">主唱</th>
             <td>
-                {{- range $i, $name := $vocal -}}
-                {{- if gt $i 0 }}, {{ end -}}
-                    <span class="{{ index $classMap $name }}">{{ $name }}</span>
+                {{- range $i, $name := . -}}
+                    {{- if gt $i 0 }}, {{ end -}}
+                    <span>{{ $name }}</span>
                 {{- end}}
             </td>
         </tr>
@@ -85,44 +37,41 @@
         <tr>
             <th scope="row" class="text-nowrap">作詞</th>
             <td>
-                {{- range $i, $name := $lyrics -}}
-                {{- $name = $name | default "-" -}}
-                {{- if gt $i 0 }}, {{ end -}}
-                    <a href="{{ printf "/lyric/%s/" ($name | urlize) }}" class="{{ index $classMap $name }}">{{ $name }}</a>
-                {{- end}}
+                {{ range $i, $term := .GetTerms "lyric" }}
+                    {{- if gt $i 0 }}, {{ end -}}
+                    <a href="{{ $term.RelPermalink }}" class="{{ $term.Params.class }}" >{{ .Title }}</a>
+                {{ end }}
             </td>
         </tr>
         <tr>
             <th scope="row" class="text-nowrap">作曲</th>
             <td>
-                {{- range $i, $name := $compositions -}}
-                {{- $name = $name | default "-" -}}
-                {{- if gt $i 0 }}, {{ end -}}
-                    <a href="{{ printf "/composition/%s/" ($name | urlize) }}" class="{{ index $classMap $name }}">{{ $name }}</a>
-                {{- end}}
+                {{ range $i, $term := .GetTerms "composition" }}
+                    {{- if gt $i 0 }}, {{ end -}}
+                    <a href="{{ $term.RelPermalink }}" class="{{ $term.Params.class }}" >{{ .Title }}</a>
+                {{ end }}
             </td>
         </tr>
         <tr>
             <th scope="row" class="text-nowrap">編曲</th>
             <td>
-                {{- range $i, $name := $arrangements -}}
-                {{- $name = $name | default "-" -}}
-                {{- if gt $i 0 }}, {{ end -}}
-                    <a href="{{ printf "/arrangement/%s/" ($name | urlize) }}" class="{{ index $classMap $name }}">{{ $name }}</a>
-                {{- end}}
+                {{ range $i, $term := .GetTerms "arrangement" }}
+                    {{- if gt $i 0 }}, {{ end -}}
+                    <a href="{{ $term.RelPermalink }}" class="{{ $term.Params.class }}" >{{ .Title }}</a>
+                {{ end }}
             </td>
         </tr>
         <tr>
             <th scope="row" class="text-nowrap">發行日</th>
             <td>
-                <span>{{ $published_time.Format "2006-01-02" }}</span>
+                <span>{{ .Date.Format "2006-01-02" }}</span>
             </td>
         </tr>
-        {{- if $first_published_time -}}
+        {{- with .Params.firstRelease -}}
         <tr>
             <th scope="row" class="text-nowrap">首次發行日</th>
             <td>
-                <span>{{ (time.AsTime $first_published_time).Format "2006-01-02" }}</span>
+                <span>{{ (time.AsTime .).Format "2006-01-02" }}</span>
             </td>
         </tr>
         {{- end -}}
