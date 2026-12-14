@@ -606,6 +606,14 @@ h4 {
     color: #f88131;
 }
 
+.docs-content td a.crtk-written {
+    display: inline-block;
+    background: linear-gradient(120deg, #253b50 35%, #fff);
+    background-clip: text;
+    color: transparent;
+}
+
+
 .docs-content .cheering-content {
     strong {
         color: var(--cheering-highlight-fg);
