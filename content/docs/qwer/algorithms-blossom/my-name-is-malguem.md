@@ -6,9 +6,9 @@ icon: "genres"
 weight: 3
 date: 2024-09-23
 images: ["/docs/qwer/algorithms-blossom/algorithms-blossom.jpg"]
-composition: ["소연 (i-dle)", "Pop Time", "Daily", "Likey"]
-lyric: ["소연 (i-dle)"]
-arrangement: ["Pop Time", "Daily", "Likey", "소연 (i-dle)"]
+composition: ["소연", "Pop Time", "Daily", "Likey"]
+lyric: ["소연"]
+arrangement: ["Pop Time", "Daily", "Likey", "소연"]
 youtube: "AlirzLFEHUI"
 description: "主打歌"
 createAt: 2026-11-23T11:18:37+08:00
