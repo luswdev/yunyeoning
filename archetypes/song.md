@@ -12,6 +12,8 @@ composition: []
 lyric: []
 arrangement: []
 original: []
+featuring: []
+vocal: []
 youtube:
 createAt: {{ .Date }}
 draft: true
