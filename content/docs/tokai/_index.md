@@ -17,7 +17,6 @@ images: ["/docs/tokai/tokai.png"]
 links: ["ig|tokai_official_", "yt|@tokai_official"]
 milestones:
 createAt: 2026-12-13T16:23:23+08:00
-draft: true
 ---
 
 {{< membertable theme="#8b5130" titlePic="/docs/tokai/tokai.png" >}}
