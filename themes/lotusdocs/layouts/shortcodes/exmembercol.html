@@ -6,8 +6,9 @@
 {{ $rotation := .Get "rotation" }}
 {{ $leader := .Get "leader" }}
 {{ $leave := .Get "leave" }}
+{{ $passaway := .Get "passaway" }}
 
 {{ with .Parent }}
-  {{ $member := dict "name" $name "real" $real "global" $global "nation" $nation "birth" $birth "rotation" $rotation "leader" $leader "leave" $leave }}
+  {{ $member := dict "name" $name "real" $real "global" $global "nation" $nation "birth" $birth "rotation" $rotation "leader" $leader "leave" $leave "passaway" $passaway }}
   {{ .Scratch.Add "members" (slice $member) }}
 {{ end }}

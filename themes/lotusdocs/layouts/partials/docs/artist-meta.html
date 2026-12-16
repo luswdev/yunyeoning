@@ -5,7 +5,7 @@
         <tbody>
         {{ if .Params.organize }}
             {{ $organize := time.AsTime .Params.organize }}
-        
+
             <th scope="row" class="text-nowrap">成立日</th>
             <td colspan="2">
                 <span>{{ $organize.Format "2006-01-02" }}</span><br>
@@ -16,7 +16,7 @@
         {{ if and .Params.debutKR .Params.debutJP }}
             {{ $debutKR := time.AsTime .Params.debutKR }}
             {{ $debutJP := time.AsTime .Params.debutJP }}
-            
+
                 <th scope="row" class="text-nowrap" rowspan="2">出道日</th>
                 <td class="debut-nation-flag">
                     {{ with resources.Get "images/flags/kr.svg" }}
@@ -28,7 +28,7 @@
                     <span class="debut-counter">(+{{ div (sub time.Now.Unix $debutKR.Unix) 86400 }} 天, {{ div (sub time.Now.Unix $debutKR.Unix) (mul 86400 365) }}週年)</span>
                 </td>
             </tr>
-            
+
                 <td class="debut-nation-flag">
                     {{ with resources.Get "images/flags/jp.svg" }}
                         {{ .Content | safeHTML }}
@@ -40,7 +40,7 @@
                 </td>
             </tr>
             {{ else }}
-            
+
                 <th scope="row" class="text-nowrap">出道日</th>
                 <td colspan="2">
                     <span>{{ .Date.Format "2006-01-02" }}</span><br>
@@ -48,8 +48,15 @@
                 </td>
             </tr>
             {{ end -}}
+        {{- with .Params.reboot -}}
+            <th scope="row" class="text-nowrap">重組日</th>
+            <td colspan="2">
+                <span>{{ (time.AsTime .).Format "2006-01-02" }}</span><br>
+                <span class="debut-counter">(+{{ div (sub time.Now.Unix (time.AsTime .).Unix) 86400 }} 天, {{ div (sub time.Now.Unix (time.AsTime .).Unix) (mul 86400 365) }}週年)</span>
+            </td>
+        {{- end -}}
         {{ if .Params.entertainment }}
-        
+
             <th scope="row" class="text-nowrap">所屬社</th>
             <td colspan="2">
                 <span>{{ .Params.entertainment }}</span>
@@ -57,7 +64,7 @@
         </tr>
         {{ end -}}
         {{ if .Params.exentertainment }}
-        
+
             <th scope="row" class="text-nowrap">前所屬社</th>
             <td colspan="2">
                 {{- range $i, $name := $exentertainment -}}
@@ -68,7 +75,7 @@
         </tr>
         {{ end -}}
         {{ if .Params.fandom }}
-        
+
             <th scope="row" class="text-nowrap">粉絲名</th>
             <td colspan="2" class="fandom-cell">
                 {{ if .Params.fandomTheme }}

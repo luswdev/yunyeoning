@@ -14,10 +14,10 @@
 {{ if .Get "primaryTheme" }}
 {{ $primaryTheme = .Get "primaryTheme" }}
 {{ end }}
-<table class="text-center align-middle table table-bordered table-bordered-outline mt-3 table-responsive"
+<table class="member-table text-center align-middle table table-bordered table-bordered-outline mt-3 table-responsive"
     style="--bs-table-border-outer-color: {{ $primaryTheme | safeCSS }};">
 {{ else }}
-<table class="text-center align-middle table table-bordered mt-3 table-responsive">
+<table class="member-table text-center align-middle table table-bordered mt-3 table-responsive">
 {{ end }}
     <tbody>
         {{ if or (.Get "titlePic") (.Get "title") }}

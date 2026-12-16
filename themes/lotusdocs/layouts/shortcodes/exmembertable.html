@@ -16,6 +16,9 @@
         {{ range $members }}
             <tr>
                 <td class="px-4 text-nowrap">
+                    {{ if .passaway }}
+                    故
+                    {{ end }}
                     {{ .name }}
                     {{ if .global }}
                         <br>
