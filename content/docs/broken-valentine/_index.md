@@ -18,7 +18,6 @@ images: ["/docs/broken-valentine/broken-valentine.png"]
 links: ["dac|SixthAugust", "xcom|bvlabel", "fb|brokenvalentine", "ig|brokenvalentine_official", "yt|@bvlabel"]
 milestones:
 createAt: 2026-12-16T20:22:42+08:00
-draft: true
 ---
 
 {{< membertable theme="#000" titlePic="/docs/broken-valentine/broken-valentine.webp" >}}
