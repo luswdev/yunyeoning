@@ -3,7 +3,7 @@ layout: "artist-view"
 title: "브로큰 발렌타인"
 subtitle: ["Broken Valentine"]
 description:
-keywords: []
+keywords: [변성환", "Byun Sunghwan", "변지환", "Byun Jihwan", "김경준", "Kim Kyung Joon", "박준호", "Park Junho", "조태희", "JO TAEHUI"]
 icon: "artist"
 weight: 38
 date: 2005-08-17
