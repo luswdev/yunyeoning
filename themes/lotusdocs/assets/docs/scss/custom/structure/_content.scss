@@ -573,6 +573,21 @@ h4 {
     color: transparent;
 }
 
+.docs-content td a.broken-valentine-written {
+    display: inline-block;
+    background: linear-gradient(to right,
+        #a4523c 0%,
+        #c98f6f 12%,
+        #ead9c0 28%,
+        #f6f3ec 42%,
+        #b9bf94 60%,
+        #a9954f 78%,
+        #efe9d8 92%,
+        #ffffff 100%);
+    background-clip: text;
+    color: transparent;
+}
+
 .docs-content td a.aro-written {
     display: inline-block;
     background: linear-gradient(to right, #B0DAB9, #FFAFBD);
