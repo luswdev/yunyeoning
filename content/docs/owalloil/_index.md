@@ -17,7 +17,6 @@ images: ["/docs/owalloil/owalloil.png"]
 links: ["ig|owalloil_official", "yt|@OWALLOIL", "mnp|owalloil"]
 milestones:
 createAt: 2026-12-14T20:46:37+08:00
-draft: true
 ---
 
 {{< membertable theme="#0145B6" titlePic="/docs/owalloil/owalloil.png" >}}
