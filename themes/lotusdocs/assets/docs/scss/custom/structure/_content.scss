@@ -688,7 +688,15 @@ h4 {
 }
 
 .member-table {
-    img {
+    td {
         max-width: 200px !important;
+
+        img {
+            max-width: 100% !important;
+
+            &.member-pic {
+                width: 100%;
+            }
+        }
     }
 }
