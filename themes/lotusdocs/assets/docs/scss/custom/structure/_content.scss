@@ -566,6 +566,13 @@ h4 {
     color: transparent;
 }
 
+.docs-content td a.owalloil-written {
+    display: inline-block;
+    background: linear-gradient(to right, #97d077, #ec7646);
+    background-clip: text;
+    color: transparent;
+}
+
 .docs-content td a.aro-written {
     display: inline-block;
     background: linear-gradient(to right, #B0DAB9, #FFAFBD);
